@@ -1,0 +1,78 @@
+# Mahabharata Shorts
+
+Numbered chapters use Telugu narration and character voices with English captions. The Telugu edition starts at Chapter 1 on December 21, 2026 at 4 PM IST. The previous English cinematic uploads are preserved under `english_cinematic` in automation_state.json. Their visibility must be managed in YouTube Studio.
+
+The release clock requests a check every 15 minutes. GitHub may run these checks late. YouTube receives private videos with a confirmed publication time up to 24 hours ahead. A Short goes live every two hours around the clock, anchored at 4 PM IST. After each six distinct Shorts, one landscape compilation is scheduled halfway to the next Short. For example, the first six run from 4 PM to 2 AM and their compilation follows at 3 AM. From Chapter 7 each Short normally includes two chapters and counts once. A final unpaired chapter can run alone. A partial compilation requires a manual request.
+
+The release settings live in automation_state.json under `start_at`, `short_interval_hours` and `shorts_per_compilation`. Each job queues up to one group plus one compilation. Later jobs resume from the saved video IDs. Missed slots move to the next interval without skipping a chapter. If YouTube does not confirm a time, check the saved video ID in YouTube Studio before resuming. YouTube handles queued releases even if GitHub misses a check. GitHub still needs to run to prepare new videos. Manual runs default to private; select public only when you intend to publish immediately. Check dry_run for a preview.
+
+[Browse the 175 episodes by story and compilation](EPISODES.md)
+
+## Stories to test first
+
+These are strong starting points for Telugu Shorts because they have a clear conflict, a recognizable character or a surprising turn. They are editorial recommendations, not a ranking based on this channel's analytics or a guarantee of views:
+
+| Episode(s) | Story | Why it can hold attention |
+|---|---|---|
+| 23–24 | Kunti calls the Sun; Karna's birth | A secret, a difficult choice and a reveal |
+| 39–41 | Arjuna's bird test; Ekalavya | A memorable challenge followed by a moral dilemma |
+| 56–57 | Draupadi's Swayamvara | A contest, a hidden identity and a dramatic choice |
+| 69–73 | The dice game and Draupadi's question | Escalating stakes and a powerful unanswered question |
+| 111–114 | The Bhagavad Gita | A crisis, practical wisdom and Krishna's cosmic revelation |
+| 124–125 | Abhimanyu enters the Chakravyuha | Immediate danger, a simple objective and a tragic cliffhanger |
+| 131–138 | Jayadratha's deadline; Karna's final duel | A ticking clock followed by an emotionally charged climax |
+
+For each Short, open with the central question or danger, establish the characters quickly, build to one reveal, and finish with the consequence or a natural next-episode tease. Keep Telugu narration easy to follow, use readable captions, and check retention and swipe-away rates in YouTube Studio to decide what to make next. No title, language, or upload schedule can guarantee views.
+
+## GitHub Actions and YouTube setup
+
+Follow the [YouTube automation setup guide](docs/YOUTUBE_AUTOMATION.md) before enabling uploads. It covers Google OAuth, the `YOUTUBE_TOKEN_JSON` repository secret, resetting the copied upload ledger for your own channel, a private dry run, and the automatic release schedule.
+
+## Add an episode
+
+Keep the English captions and shot cues in Mahabharata.txt. Add one Telugu line per cue in telugu.json. Each chapter's source field holds the SHA-256 of the trimmed English dialogue joined with line feeds and no final newline. Changing the source requires checking the translation and updating this field. Update spoken.txt, bhaagalu.txt, title_audio, topics.json and the shot directions for new chapters. Run `python -m unittest test_telugu` before pushing to main. Keep previously uploaded sections in place so the landscape renderer can reuse them. Use the existing episode as a guide for supported speakers and scenes.
+
+```text
+## **Episode 176: A Promise by the River**
+
+Narrator | river | What could make a king break his promise?
+
+Shantanu | shantanu+ganga | Tell me why.
+```
+
+Use a unique episode number, one spoken line per row and a blank line between rows. The workflow reads supplied stories. It does not write new episodes.
+
+The series uses the Hima Telugu ONNX model. On Python 3.14 install `python -m pip install -r .engine/requirements.txt imageio-ffmpeg` and run `python .engine/get_telugu.py`. The installer checks files against .engine/voice-files.json. The legacy English engine is used only for unnumbered standalone stories. The first ten chapters have hand-written Telugu adaptations. Later chapters use local IndicTrans2 translations with selected edits and may need additional review.
+
+## Upload history
+
+Only automation_state.json is committed by the workflow. This public history includes video IDs. Keep it intact to prevent duplicate uploads. Generated media stays on the temporary Ubuntu runner.
+
+## Scheduled Instagram Reels
+
+Only scheduled main runs with both INSTAGRAM_ACCESS_TOKEN and INSTAGRAM_USERNAME configured as repository secrets can post a public Reel. The token must be for Instagram Login with profile and content publishing permissions. Renew it before it expires. Manual runs and dry runs never post to Instagram.
+
+The workflow checks the username and uses the next pending Instagram episode. If YouTube rendered the same portrait during the run, it reuses that file. Otherwise it renders a fresh portrait. Landscape compilations stay on YouTube. Instagram gets its own caption and hashtags.
+
+The reels-transfer prerelease briefly hosts the public MP4 so Meta can fetch it. The workflow tries to delete that asset before publishing. Check for leftover assets if a job is interrupted. Check Instagram before clearing any uncertain pending_reel entry. Upload history in automation_state.json is public. Never commit access tokens.
+
+## Cinematic renderer
+
+The scheduled Shorts, individual chapters, Reels and landscape compilations share the same renderer. Run a local preview with the installed voice archive and renderer dependencies.
+
+```sh
+python daily.py --episode 31 --pair
+python daily.py --episode 25 --landscape
+python -m unittest test_cinema test_publish_schedule
+```
+
+The optional `--classic` flag selects the original visual treatment for a local comparison. It keeps the same narration and music. No upload is performed by daily.py.
+
+All 175 chapters have line-by-line staging. The six original directed sequences live in `.engine/staging.py`. The other chapters use cue sheets in `.engine/direction/`. Each numbered row maps consecutive spoken lines to a location, cast, action and optional mood. For example, `R:ganga+shantanu:warn` stages Ganga warning Shantanu at the river. Shared blocking lives in motion.py and each arc has its own Python module for chapter-specific actions. A cue count mismatch stops the render. Review the cue order when editing dialogue. Generic staging remains available for standalone stories.
+
+Run `python -m unittest test_motion` to render three small foreground samples of every shot in both formats in memory. This catches identical sampled sequences and frozen subjects without relying on text or scenery. It cannot measure perceived similarity or certify every video frame.
+
+The original YouTube ledger lives under `original` and stays separate from new uploads and compilation batches. Instagram progress stays independent.
+
+The renderer composites hand-coded animated figures, props and effects over original AI-generated background paintings. The two scenery sheets contain four settings each, with a separate underwater painting. The title illustrations for Chapters 25, 31 and 39 are more detailed than the moving stage figures. The production engine uses the same 24 fps timing, portrait and landscape dimensions and voice files in both modes.
+# storyteller
