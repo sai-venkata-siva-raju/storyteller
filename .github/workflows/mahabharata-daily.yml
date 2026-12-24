@@ -1,0 +1,210 @@
+name: Daily Mahabharata
+
+on:
+  workflow_call:
+  # Validate scheduler changes on GitHub without publishing from a push.
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/mahabharata-daily.yml
+      - .github/workflows/release-clock.yml
+      - '.engine/**'
+      - telugu.json
+      - bhaagalu.py
+      - test_telugu.py
+      - test_motion.py
+      - test_cinema.py
+      - storypot.py
+      - daily.py
+      - automate.py
+      - publish_schedule.py
+      - test_publish_schedule.py
+  workflow_dispatch:
+    inputs:
+      queue_due:
+        description: Queue upcoming public releases at their scheduled times
+        type: boolean
+        default: false
+      dry_run:
+        description: Preview only, skip YouTube publishing and saving state
+        type: boolean
+        default: false
+      episode:
+        description: Episode • Enter a number from 1 to 175, e.g. 12, or leave blank for the next pending episode. The script is already saved.
+        type: string
+        required: false
+      batch_size:
+        description: Distinct Shorts per compilation
+        type: string
+        default: "6"
+      compile_now:
+        description: Include a partial batch now
+        type: boolean
+        default: false
+      privacy:
+        description: YouTube visibility
+        type: choice
+        default: private
+        options: [private, unlisted, public]
+
+permissions:
+  contents: read
+
+jobs:
+  scheduler:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      ready: ${{ steps.gate.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Test scheduling rules
+        if: github.event_name == 'push'
+        run: python3 -B -m unittest -v test_publish_schedule
+      - name: Check current IST slots and upload history
+        id: slots
+        if: github.event_name != 'workflow_dispatch'
+        run: python3 -B publish_schedule.py
+      - name: Decide whether to render
+        id: gate
+        env:
+          MODE: ${{ steps.slots.outputs.mode }}
+          REEL: ${{ steps.slots.outputs.reel == 'true' && secrets.INSTAGRAM_ACCESS_TOKEN != '' && secrets.INSTAGRAM_USERNAME != '' }}
+        run: |
+          case "$GITHUB_EVENT_NAME" in
+            workflow_dispatch) echo 'ready=yes' >> "$GITHUB_OUTPUT" ;;
+            schedule)
+              if [[ "$MODE" == short || "$MODE" == compilation || "$REEL" == true ]]; then
+                echo 'ready=yes' >> "$GITHUB_OUTPUT"
+              else
+                echo 'No scheduled work due.'
+              fi ;;
+            push) echo 'Validation only. Publishing disabled.' ;;
+          esac
+
+  verify-linux:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Install verified speech engine
+        run: bash .engine/setup-linux.sh
+      - name: Check every script and render a sample in both formats
+        run: |
+          python -B -m unittest test_cinema test_motion test_telugu
+          python -B daily.py --episode 1
+          python -B daily.py --episode 1 --landscape
+
+  render:
+    needs: scheduler
+    if: github.event_name != 'push' && needs.scheduler.outputs.ready == 'yes'
+    permissions:
+      contents: write
+    concurrency:
+      group: mahabharata-uploads
+      cancel-in-progress: false
+    # Recheck main after acquiring the upload lock in case another run finished.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Check outstanding slots against latest main
+        id: slots
+        if: github.event_name == 'schedule' || inputs.queue_due
+        run: python -B publish_schedule.py
+
+      - name: Check authorization
+        id: gate
+        env:
+          HAS_REELS: ${{ github.event_name == 'schedule' && steps.slots.outputs.reel == 'true' && secrets.INSTAGRAM_ACCESS_TOKEN != '' && secrets.INSTAGRAM_USERNAME != '' }}
+          HAS_TOKEN: ${{ secrets.YOUTUBE_TOKEN_JSON != '' }}
+          MODE: ${{ steps.slots.outputs.mode }}
+        run: |
+          echo "reels=$HAS_REELS" >> "$GITHUB_OUTPUT"
+          if [[ "$MODE" != idle && ( "$DRY" == true || "$HAS_TOKEN" == true ) ]]; then
+            echo 'youtube=true' >> "$GITHUB_OUTPUT"
+            echo 'ready=yes' >> "$GITHUB_OUTPUT"
+          elif [[ "$HAS_REELS" == true ]]; then
+            echo 'ready=yes' >> "$GITHUB_OUTPUT"
+            if [[ "$MODE" != idle ]]; then echo '::warning::YouTube token missing.'; fi
+          elif [[ "$MODE" != idle ]]; then
+            echo '::error::Configure YOUTUBE_TOKEN_JSON or use dry_run.'
+            exit 1
+          else
+            echo 'No authorized uploads due.'
+          fi
+
+      - name: Prepare renderer and verify voice download
+        id: prepare
+        if: steps.gate.outputs.ready == 'yes'
+        run: |
+          bash .engine/setup-linux.sh
+          if [[ "$DRY" != true ]]; then python -m pip install -r requirements-youtube.txt; fi
+
+      - name: Render episode and process landscape batch
+        id: episode
+        if: steps.gate.outputs.youtube == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YOUTUBE_TOKEN_JSON: ${{ env.DRY != 'true' && secrets.YOUTUBE_TOKEN_JSON || '' }}
+          MODE: ${{ steps.slots.outputs.mode }}
+          QUEUE_DUE: ${{ inputs.queue_due }}
+          EPISODE: ${{ inputs.episode }}
+          BATCH: ${{ inputs.batch_size || '6' }}
+          PRIVACY: ${{ inputs.privacy || 'private' }}
+          COMPILE_NOW: ${{ inputs.compile_now || false }}
+        run: |
+          args=(--stateless-landscape "--batch-size=$BATCH" "--privacy=$PRIVACY")
+          if [[ "$QUEUE_DUE" == true && "$DRY" == true ]]; then
+            echo 'Preview only. See the slot check above.'
+            exit 0
+          fi
+          if [[ "$GITHUB_EVENT_NAME" == schedule || "$QUEUE_DUE" == true ]]; then
+            # Keep completed uploads if a later chapter fails or the runner is interrupted.
+            limit=$(python -c 'import json; print(1 + json.load(open("automation_state.json"))["shorts_per_compilation"])')
+            for ((i=0; i<limit; i++)); do
+              env -u GH_TOKEN python -B -u publish_schedule.py --one
+              if git diff --quiet -- automation_state.json; then break; fi
+              env -u YOUTUBE_TOKEN_JSON bash .engine/save-progress.sh
+            done
+            exit 0
+          fi
+          if [[ -n "$EPISODE" ]]; then args+=("--episode=$EPISODE"); fi
+          if [[ "$COMPILE_NOW" == true ]]; then args+=(--compile-now); fi
+          if [[ "$DRY" == true ]]; then args+=(--dry-run); fi
+          env -u GH_TOKEN python -B -u automate.py "${args[@]}"
+
+      - name: Publish one scheduled Instagram Reel
+        id: reel
+        if: "!cancelled() && steps.prepare.outcome == 'success' && steps.gate.outputs.reels == 'true' && env.DRY != 'true'"
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USERNAME: ${{ secrets.INSTAGRAM_USERNAME }}
+          GH_TOKEN: ${{ github.token }}
+        run: python -B -u instagram_reels.py
+
+      - name: Save upload progress for both platforms
+        if: always() && env.DRY != 'true' && steps.prepare.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash .engine/save-progress.sh
