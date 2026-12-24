@@ -1393,6 +1393,27 @@
       "schedule_confirmed": true,
       "youtube_id": "KifwAaQTjTE",
       "uploaded_at": "2026-12-24T01:36:42.212836+00:00"
+    },
+    {
+      "episodes": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "created_at": "2026-12-24T11:24:53.463286+00:00",
+      "publish_at": "2026-12-25T09:30:00+00:00",
+      "schedule_confirmed": true,
+      "youtube_id": "paA__ypG6jQ",
+      "uploaded_at": "2026-12-24T11:24:56.677558+00:00"
     }
   ],
   "short_interval_hours": 2,
