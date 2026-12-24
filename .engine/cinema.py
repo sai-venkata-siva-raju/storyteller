@@ -1,4 +1,4 @@
-"""Scene renderer for both the portrait and landscape Mahabharatam editions."""
+"""Scene renderer for the portrait and landscape story editions."""
 from functools import lru_cache
 from math import sin, cos, pi
 from pathlib import Path
@@ -413,7 +413,7 @@ def titles(size,title,count,fps,shot,closing=False):
         color='#ffda84'
         center=.72*h
         draw.text((w/2,h*.094),'S T O R Y   P O T',anchor='mm',font=font(21 if wide else 24),fill=color,stroke_width=2,stroke_fill=INK)
-        sub='THANK YOU  •  SUBSCRIBE' if closing else 'MAHABHARATAM'+(f'    /    {shot.number:02}' if shot.number else '')
+        sub='THANK YOU  •  SUBSCRIBE' if closing else 'RAMAYANAM'+(f'    /    {shot.number:02}' if shot.number else '')
         draw.text((w/2,center-face.size*len(lines)*.61-28),sub,anchor='mm',font=font(21 if wide else 24),fill=color,stroke_width=2,stroke_fill=INK)
         for j,row in enumerate(lines):
             draw.text((w/2,center+(j-(len(lines)-1)/2)*face.size*1.12),row,anchor='mm',font=face,

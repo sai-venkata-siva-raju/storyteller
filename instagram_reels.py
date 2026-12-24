@@ -53,7 +53,7 @@ def transfer(path):
 
 def caption(n, title):
     hook, hashtags, _ = discover([n], "reel")
-    return f"{hook}\n\n{spoken_name(n)} · Mahabharatam in Telugu · Episode {n}\nWatch on YouTube · youtube.com/@storypot07\n\n{hashtags}"
+    return f"{hook}\n\n{spoken_name(n)} · Ramayanam in Telugu · Episode {n}\n\n{hashtags}"
 
 
 def portrait(n):

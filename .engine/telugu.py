@@ -17,13 +17,34 @@ CAST = {
     'gandhari': ('Lakshmi', 88), 'draupadi': ('Bhavana', 68),
     'krishna': ('Srinivas', 83), 'arjuna': ('Karthik', 46),
     'elder': ('Srinivas', 64), 'drona': ('Srinivas', 20),
-    'dhritarashtra': ('Srinivas', 29), 'bhima': ('Srinivas', 51)
+    'dhritarashtra': ('Srinivas', 29), 'bhima': ('Srinivas', 51),
+    'rama': ('Srinivas', 72), 'sita': ('Sravani', 93),
+    'lakshmana': ('Karthik', 31), 'dasharatha': ('Srinivas', 72),
+    'kausalya': ('Lakshmi', 29), 'kaikeyi': ('Lakshmi', 88),
+    'bharata': ('Srinivas', 64), 'shatrughna': ('Karthik', 46),
+    'vishwamitra': ('Srinivas', 20), 'janaka': ('Srinivas', 52),
+    'parashurama': ('Pranay', 52), 'ahalya': ('Bhavana', 51),
+    'surpanakha': ('Bhavana', 51), 'maricha': ('Srinivas', 37),
+    'ravana': ('Srinivas', 19), 'jatayu': ('Srinivas', 64),
+    'kabandha': ('Srinivas', 51), 'sabari': ('Sravani', 36),
+    'sugreeva': ('Karthik', 46), 'vali': ('Srinivas', 51),
+    'hanuman': ('Pranay', 41), 'jambavan': ('Srinivas', 64),
+    'angada': ('Karthik', 46), 'tara': ('Lakshmi', 88),
+    'sampati': ('Srinivas', 64), 'vibhishana': ('Pranay', 52),
+    'indrajit': ('Karthik', 31), 'kumbhakarna': ('Srinivas', 51),
+    'mandodari': ('Sravani', 36), 'agastya': ('Srinivas', 20),
+    'lava': ('Karthik', 31), 'kusha': ('Srinivas', 64),
+    'rishi': ('Srinivas', 64), 'brahma': ('Pranay', 52),
+    'valmiki': ('Srinivas', 64), 'narada': ('Srinivas', 64),
+    'agni': ('Pranay', 52), 'guha': ('Srinivas', 52),
+    'manthara': ('Bhavana', 51), 'tataka': ('Sravani', 36),
+    'khara': ('Srinivas', 51), 'nala': ('Karthik', 46),
 }
 
 
 @lru_cache(maxsize=1)
 def script():
-    return json.loads((ROOT/'telugu.json').read_text(encoding='utf8'))
+    return json.loads((ROOT/'ramayana_te.json').read_text(encoding='utf8'))
 
 
 def lines(number, beats):

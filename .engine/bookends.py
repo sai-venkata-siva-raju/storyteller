@@ -38,7 +38,7 @@ def decorate(image,index,k,total,number,current,following,pair_end=None):
         d.polygon([(360,874),(370,884),(360,894),(350,884)],fill=GOLD)
         for x in [223,387]:
             d.line((x,884,x+110,884),GOLD,width=2)
-        d.text((360,959),f'NEXT   /   EPISODE {number+1:02d}' if following else 'M A H A B H A R A T A',
+        d.text((360,959),f'NEXT   /   EPISODE {number+1:02d}' if following else 'R A M A Y A N A',
                font=font(28),fill=GOLD,anchor='mm')
         title(d,following or 'To be continued',1035,51)
         image=Image.blend(image,panel,alpha)

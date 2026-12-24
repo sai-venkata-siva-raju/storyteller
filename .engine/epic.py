@@ -1,4 +1,4 @@
-"""Character styling and reusable shots for the English Mahabharata series."""
+"""Character styling and reusable shots for the story editions."""
 from math import sin, pi
 from lake_art import p, g, o, halo, portrait, crown, hand, lotus, ease, G, N, H, C, R, T
 
@@ -43,10 +43,54 @@ CAST = {
  'krishna':('nakula','#e99916',15,'peacock'),
  'subhadra':('madri','#db6431',7,''),
  'abhimanyu':('nakula','#3659a1',18,'gem'),
+ 'rama':('arjuna','#356f50',13,'crown'),
+ 'valmiki':('king','#8c6138',16,'sage'),
+ 'narada':('king','#d89931',16,'sage'),
+ 'agni':('king','#c95922',17,'crown'),
+ 'sita':('kunti','#c88b34',5,'gem'),
+ 'lakshmana':('arjuna','#397b59',13,''),
+ 'dasharatha':('king','#87333c',15,'crown'),
+ 'kausalya':('kunti','#9a506e',5,''),
+ 'kaikeyi':('madri','#6c397c',6,'veil'),
+ 'bharata':('nakula','#3e5e92',15,'crown'),
+ 'shatrughna':('nakula','#47795b',12,''),
+ 'vishwamitra':('king','#a15c32',16,'sage'),
+ 'janaka':('king','#6d773c',14,'crown'),
+ 'guha':('bhima','#744833',14,'wrap'),
+ 'manthara':('kunti','#553b64',7,''),
+ 'parashurama':('bhima','#74422e',14,'axe'),
+ 'ahalya':('madri','#527d91',9,''),
+ 'tataka':('bhima','#4b493c',17,'crown'),
+ 'surpanakha':('madri','#8c3d66',1,''),
+ 'maricha':('bhima','#8c6034',14,'wrap'),
+ 'khara':('bhima','#7e4033',14,'crown'),
+ 'ravana':('bhima','#752c3d',17,'crown'),
+ 'jatayu':('nakula','#75583e',16,'wing'),
+ 'kabandha':('bhima','#6c3e3a',0,'wrap'),
+ 'sabari':('madri','#8c6748',0,'sage'),
+ 'sugreeva':('bhima','#a3532c',16,'crown'),
+ 'vali':('bhima','#6f3b2b',17,'crown'),
+ 'hanuman':('bhima','#9f4d26',16,'wrap'),
+ 'jambavan':('king','#5f4b39',16,'silver'),
+ 'angada':('arjuna','#a85a37',12,'crown'),
+ 'nala':('arjuna','#6e7147',13,''),
+ 'tara':('kunti','#54835e',7,'gem'),
+ 'sampati':('king','#805b44',0,'wing'),
+ 'vibhishana':('nakula','#49706b',16,'crown'),
+ 'indrajit':('arjuna','#532d65',14,'gem'),
+ 'kumbhakarna':('bhima','#6b4537',17,'crown'),
+ 'mandodari':('kunti','#73516d',8,'gem'),
+ 'agastya':('king','#b45b2a',16,'sage'),
+ 'lava':('nakula','#5a7c54',13,''),
+ 'kusha':('arjuna','#6c7145',13,''),
+ 'rishi':('king','#8c6138',16,'sage'),
+ 'brahma':('king','#ba883b',18,'crown'),
 }
 ALIASES={'bheeshma':'bhishma','santanu':'shantanu','satyavathi':'satyavati',
          'bheema':'bhima','arjun':'arjuna','krishn':'krishna','grandfather':'elder',
-         'yudhisthira':'yudhishthira','dronacharya':'drona','old bhishma':'elder'}
+         'yudhisthira':'yudhishthira','dronacharya':'drona','old bhishma':'elder',
+         'sugriva':'sugreeva','ramachandra':'rama','janaki':'sita',
+         'lakshman':'lakshmana','ravana':'ravana','hanumaan':'hanuman'}
 PLACES=set('boat petals throne crown duel battlefield court sisters chariot arrows forest heart-prince blindfold dice wheel'.split())
 
 

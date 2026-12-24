@@ -1,4 +1,4 @@
-name: Mahabharata release clock
+name: Ramayanam release clock
 
 on:
   schedule:
@@ -10,5 +10,5 @@ permissions:
 
 jobs:
   publish:
-    uses: ./.github/workflows/mahabharata-daily.yml
+    uses: ./.github/workflows/ramayanam-daily.yml
     secrets: inherit

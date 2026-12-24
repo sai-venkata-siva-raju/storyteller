@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-Automate Mahabharata video generation (vertical Shorts + compiled landscape videos)
+Automate Ramayana video generation (vertical Shorts + compiled landscape videos)
 and YouTube uploads using the existing daily.py generator and YouTube Data API v3.
 
 Works both locally on macOS and unattended in GitHub Actions.
-Drop this file into the same folder as daily.py, Mahabharata.txt, .engine/, .voice/, and .venv/.
+Drop this file into the same folder as daily.py, Ramayana.txt, .engine/, .voice/, and .venv/.
 """
 
 import argparse
@@ -21,7 +21,7 @@ from bhaagalu import short_metadata, chapters_metadata
 ROOT = Path(__file__).resolve().parent
 PYTHON = ROOT / ".venv" / "bin" / "python"
 DAILY_PY = ROOT / "daily.py"
-BOOK_PATH = ROOT / "Mahabharata.txt"
+BOOK_PATH = ROOT / "Ramayana.txt"
 OUTPUT_DIR = ROOT / "output"
 COMPILATIONS_DIR = OUTPUT_DIR / "compilations"
 STATE_PATH = ROOT / "automation_state.json"
@@ -48,7 +48,7 @@ def save_state(state: dict) -> None:
 
 
 def parse_episodes() -> dict[int, str]:
-    """Read episode numbers and titles from Mahabharata.txt using the same pattern as daily.py."""
+    """Read episode numbers and titles from Ramayana.txt using the same pattern as daily.py."""
     book = BOOK_PATH.read_text(encoding="utf-8-sig")
     entries: dict[int, str] = {}
     for part in re.split(r"^[ \t]*##[ \t]+", book, flags=re.MULTILINE)[1:]:
@@ -351,7 +351,7 @@ def pending_groups(episodes, state):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Automate Mahabharata video generation and YouTube upload.")
+    parser = argparse.ArgumentParser(description="Automate Ramayana video generation and YouTube upload.")
     parser.add_argument("--episode", type=int, help="Generate and upload a specific episode number.")
     parser.add_argument("--batch-size", type=int, default=6, help="Number of distinct Shorts per compilation video (default: 6).")
     parser.add_argument("--compile-now", action="store_true", help="Compile all uncompiled landscape episodes immediately even if below batch size.")
@@ -384,7 +384,7 @@ def main():
 
     if ep_num is not None:
         if ep_num not in episodes:
-            raise ValueError(f"Episode {ep_num} not found in Mahabharata.txt (available: {list(episodes)})")
+            raise ValueError(f"Episode {ep_num} not found in Ramayana.txt (available: {list(episodes)})")
 
         key = str(ep_num)
 
@@ -439,7 +439,7 @@ def main():
                 if not args.dry_run:
                     save_state(state)
     elif not args.landscape_only:
-        print("All episodes in Mahabharata.txt have already been uploaded as Shorts.")
+        print("All episodes in Ramayana.txt have already been uploaded as Shorts.")
 
     # 3. Compile landscape batch when ready
     if args.skip_landscape:
@@ -479,7 +479,7 @@ def main():
         ready_landscape = ready_landscape[: args.batch_size] if not args.compile_now else ready_landscape
 
     start_ep, end_ep = ready_landscape[0][0], ready_landscape[-1][0]
-    comp_slug = f"Mahabharata-Ep-{start_ep:02d}-to-{end_ep:02d}-Full.mp4"
+    comp_slug = f"Ramayana-Ep-{start_ep:02d}-to-{end_ep:02d}-Full.mp4"
     comp_path = COMPILATIONS_DIR / comp_slug
     comp_path, chapters = compile_landscape(ready_landscape, comp_path)
 

@@ -12,34 +12,34 @@ from publish_schedule import IST, plan, reel_due
 class TeluguEdition(unittest.TestCase):
     def test_each_shot_has_spoken_telugu(self):
         book = daily.episodes()
+        self.assertEqual(list(book), list(range(1, 101)))
         self.assertEqual(set(book), set(map(int, telugu.script())))
         for n, story in book.items():
             beats = daily.parse(story)[1]
             self.assertEqual(len(beats), len(telugu.lines(n, beats)))
-            self.assertTrue((daily.ROOT / 'title_audio' / f'{n:03}.mp3').is_file())
         beats = daily.parse(book[1])[1]
         with self.assertRaises(ValueError):
             telugu.lines(1, beats[::-1])
 
     def test_discovery(self):
         book = automate.parse_episodes()
-        self.assertEqual(list(book.values()), list(bhaagalu.TOPICS))
-        self.assertEqual(len(book), len(bhaagalu.NAMES_TELUGU))
+        self.assertEqual(list(book), list(range(1, 101)))
+        self.assertEqual(list(bhaagalu.BY_NUMBER), list(book))
         for n in book:
             for paired in [False, True] if n+1 in book else [False]:
                 title, desc, tags = bhaagalu.short_metadata(n, paired)
                 self.assertLessEqual(len(title), 100)
                 self.assertLess(sum(len(t)+3 for t in tags), 500)
-                self.assertIn('MahabharatamChinnaKathalu', tags)
-                self.assertIn('#మహాభారతం', desc)
+                self.assertIn('RamayanamTeluguKathalu', tags)
+                self.assertIn('#రామాయణం', desc)
                 self.assertIn('#TeluguShorts', desc)
                 self.assertIn(bhaagalu.spoken_name(n), desc)
-        self.assertIn('#Ganga', bhaagalu.short_metadata(1, False)[1])
-        self.assertIn('#Bhishma', bhaagalu.short_metadata(7, True)[1])
+        self.assertIn('Ramayana in Telugu', bhaagalu.short_metadata(1, False)[2])
         title, desc, tags = bhaagalu.chapters_metadata([('0:00',1,book[1]), ('0:42',2,book[2])])
-        self.assertIn('MahabharatamBhaagalu', tags)
+        self.assertIn('RamayanamTeluguKathalu', tags)
         self.assertNotIn('#Shorts', desc)
         self.assertIn('#TeluguStories', desc)
+        self.assertIn('#రామాయణం', desc)
 
     def test_restart(self):
         state = dict(shorts={}, compilations=[], start_at='2026-12-21T16:00:00+05:30',

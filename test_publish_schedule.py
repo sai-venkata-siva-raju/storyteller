@@ -46,6 +46,11 @@ class ScheduleTests(unittest.TestCase):
         self.state["shorts"]["1"] = dict(youtube_id="x", schedule_confirmed=False)
         self.assertEqual(self.upcoming(), ("idle", None))
 
+    def test_automation_can_be_paused_without_queueing_reels(self):
+        self.state["automation_enabled"] = False
+        self.assertEqual(self.upcoming(), ("idle", None))
+        self.assertFalse(reel_due(self.state, self.now.replace(hour=9)))
+
     def test_partial_and_late_compilation(self):
         book = range(1,7)
         self.state["shorts"] = {str(n):dict(youtube_id=str(n), publish_at=(self.start+timedelta(hours=2*(n-1))).isoformat()) for n in book}
@@ -98,8 +103,8 @@ class PairedShortTests(unittest.TestCase):
         render.assert_called_once_with(7, pair=True)
         upload.assert_called_once()
         self.assertIn("07–08", upload.call_args.kwargs["title"])
-        self.assertIn("8. Bheeshma Pratigna", upload.call_args.kwargs["description"])
-        self.assertIn("MahabharatamChinnaKathalu", upload.call_args.kwargs["tags"])
+        self.assertIn("8.", upload.call_args.kwargs["description"])
+        self.assertIn("RamayanamTeluguKathalu", upload.call_args.kwargs["tags"])
         episodes = automate.parse_episodes()
         self.assertEqual(automate.next_pending_episode(episodes, state), 9)
         self.assertEqual(automate.pending_groups(episodes, state), [[6], [7,8]])

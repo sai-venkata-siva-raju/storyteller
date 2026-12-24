@@ -56,14 +56,15 @@ def mentions(text):
 def unique(names):
     return list(dict.fromkeys(n for n in names if n in STAGE_CAST))
 
-def plan(beats,number=None):
-    if number==25 and len(beats)==len(HUNT) and 'single arrow' in beats[0][3]:
+def plan(beats,number=None,series='mahabharata'):
+    ramayana=series=='ramayana'
+    if not ramayana and number==25 and len(beats)==len(HUNT) and 'single arrow' in beats[0][3]:
         return [Shot(realm,act,tuple(cast.split()),mood,25,i)
                 for i,(realm,act,cast,mood) in enumerate(HUNT)]
-    if number==39 and len(beats)==len(LESSON) and 'whole tree' in beats[0][3]:
+    if not ramayana and number==39 and len(beats)==len(LESSON) and 'whole tree' in beats[0][3]:
         return [Shot('forest',act,tuple(cast.split()),'focus',39,i)
                 for i,(act,cast) in enumerate(LESSON)]
-    if number==31 and len(beats)==11 and 'five boys' in beats[0][3]:
+    if not ramayana and number==31 and len(beats)==11 and 'five boys' in beats[0][3]:
         return [Shot(place,action,tuple(cast.split()),mood,31,i)
                 for i,(place,action,cast,mood) in enumerate([
             ('forest','homecoming','kunti','grief'), ('garden','spring','pandu madri','quiet'),
@@ -72,7 +73,7 @@ def plan(beats,number=None):
             ('garden','memory','kunti madri','quiet'), ('forest','twins','nakula sahadeva','grief'),
             ('forest','arms','kunti','grief'), ('forest','gather','kunti','grief'),
             ('hall','homecoming','kunti','quiet')])]
-    if number==32 and len(beats)==11 and "children's game" in beats[0][3]:
+    if not ramayana and number==32 and len(beats)==11 and "children's game" in beats[0][3]:
         return [Shot(place,action,tuple(cast.split()),mood,32,i)
                 for i,(place,action,cast,mood) in enumerate([
             ('garden','race','duryodhana bhima','quiet'), ('forest','overtake','bhima duryodhana','quiet'),
@@ -81,7 +82,7 @@ def plan(beats,number=None):
             ('hall','pair','yudhishthira bhima arjuna','quiet'), ('hall','crown','yudhishthira','fear'),
             ('hall','pair','duryodhana bhima','rage'), ('river','children','duryodhana','quiet'),
             ('night','childClose','duryodhana','rage')])]
-    if number==33 and len(beats)==11 and 'snakebite' in beats[0][3]:
+    if not ramayana and number==33 and len(beats)==11 and 'snakebite' in beats[0][3]:
         return [Shot(place,action,tuple(cast.split()),mood,33,i)
                 for i,(place,action,cast,mood) in enumerate([
             ('deep','snake','bhima','fear'), ('river','picnic','duryodhana bhima','quiet'),
@@ -90,7 +91,7 @@ def plan(beats,number=None):
             ('deep','childClose','bhima','fear'), ('deep','swarm','bhima','rage'),
             ('deep','childClose','bhima','rage'), ('deep','breakFree','bhima','rage'),
             ('deep','children','bhima','focus')])]
-    if number==34 and len(beats)==11 and 'underwater' in beats[0][3]:
+    if not ramayana and number==34 and len(beats)==11 and 'underwater' in beats[0][3]:
         return [Shot(place,action,tuple(cast.split()),mood,34,i)
                 for i,(place,action,cast,mood) in enumerate([
             ('deep','children','bhima','focus'), ('hall','close','kunti','grief'),
@@ -99,7 +100,7 @@ def plan(beats,number=None):
             ('deep','bowl','bhima','quiet'), ('deep','children','bhima','quiet'),
             ('hall','return','kunti bhima','quiet'), ('hall','childClose','bhima','quiet'),
             ('hall','children','duryodhana bhima','fear')])]
-    if number and 1 <= number <= 175:
+    if not ramayana and number and 1 <= number <= 175:
         if number in SPECIAL:
             raise ValueError(f'Chapter {number} no longer matches its choreography')
         return directed(Shot, beats, number)
@@ -131,25 +132,53 @@ def plan(beats,number=None):
         if re.search('battle|kill|angry|fight|revenge|burn|arrow|vow|rage',text):mood='rage'
         elif re.search('die|dead|death|lost|tears|pain|left|never|grief|alone',text):mood='grief'
         elif re.search('fear|afraid|shook|curse|shock|terrified',text):mood='fear'
-        action='pair' if len(cast)>1 else ('close','full','medium')[(i+(number or 0))%3]
-        if voice in CAST and voice in cast:action='speak'
-        if tag=='arrows' and cast and cast[0] in ('arjuna','karna','pandu','ekalavya','bhishma','drona','abhimanyu','elder','devavrata','ashwatthama'):
-            action='archery'
-        elif tag in ('dice','wheel','boat','chariot','lotus','crown','duel','blindfold'):
-            action={'chariot':'travel','blindfold':'close'}.get(tag,tag)
-        elif tag in ('throne','stars','sunrise','palace','battlefield','river','lake','forest','court') and not people[i] and i%2==0:
-            action='vista'
-        elif mood=='grief' and action!='pair':action='close'
-        elif action=='full':action='track'
-        if not cast and action not in ('dice','lotus','wheel','crown'):action='vista'
-        if out and (out[-1].action,out[-1].realm)==(action,realm) and action not in ('pair','speak'):
-            action='medium' if cast and action!='medium' else 'vista'
-        if action=='duel' and len(cast)<2:cast=unique([*cast,*last,*later,*main])[:2]
-        if (number,i) in {(24,3),(24,4),(24,6),(24,7),(26,9),(27,2),(27,5),(27,8),(27,9),(30,3)}:
+        if ramayana:
+            if re.search(r'\b(aim|arrow|bow|shoot|archer)\b',text):
+                action='shoot' if re.search(r'\b(shoot|released|struck)\b',text) else 'aim'
+            elif re.search(r'\b(battle|fight|attack|duel|warrior|strike|defeat)\b',text):
+                action='clash' if len(cast)>1 else 'strike'
+            elif re.search(r'\b(chase|pursue|escape|flee|ran|run)\b',text):
+                action='chase'
+            elif re.search(r'\b(travel|journey|cross|left|arrived|return|returned)\b',text):
+                action='cross'
+            elif re.search(r'\b(oath|vow|promise)\b',text):
+                action='vow'
+            elif re.search(r'\b(reveal|truth|secret|discover)\b',text):
+                action='reveal'
+            elif re.search(r'\b(fall|fell|death|died|dies)\b',text):
+                action='fall'
+            elif voice in cast:
+                action='answer'
+            elif len(cast)>1:
+                action='approach'
+            else:
+                action='enter'
+            if tag in ('lotus','wheel','deer','horse','snake','bird','crown'):
+                action=tag
+            if out and (out[-1].action,out[-1].realm)==(action,realm):
+                action={'answer':'approach','approach':'cross','cross':'enter','enter':'reveal',
+                        'reveal':'warn','warn':'answer','clash':'strike','strike':'aim',
+                        'aim':'clash','fall':'grieve','grieve':'answer'}.get(action,'answer')
+        else:
+            action='pair' if len(cast)>1 else ('close','full','medium')[(i+(number or 0))%3]
+            if voice in CAST and voice in cast:action='speak'
+            if tag=='arrows' and cast and cast[0] in ('arjuna','karna','pandu','ekalavya','bhishma','drona','abhimanyu','elder','devavrata','ashwatthama'):
+                action='archery'
+            elif tag in ('dice','wheel','boat','chariot','lotus','crown','duel','blindfold'):
+                action={'chariot':'travel','blindfold':'close'}.get(tag,tag)
+            elif tag in ('throne','stars','sunrise','palace','battlefield','river','lake','forest','court') and not people[i] and i%2==0:
+                action='vista'
+            elif mood=='grief' and action!='pair':action='close'
+            elif action=='full':action='track'
+            if not cast and action not in ('dice','lotus','wheel','crown'):action='vista'
+            if out and (out[-1].action,out[-1].realm)==(action,realm) and action not in ('pair','speak'):
+                action='medium' if cast and action!='medium' else 'vista'
+            if action=='duel' and len(cast)<2:cast=unique([*cast,*last,*later,*main])[:2]
+        if not ramayana and (number,i) in {(24,3),(24,4),(24,6),(24,7),(26,9),(27,2),(27,5),(27,8),(27,9),(30,3)}:
             action='cradle'
             if number==24:realm='river'
             if number==27:realm='hall' if i>6 else 'mountain'
-        if (number,i) in {(27,10),(30,9)}:action='twoCradles'
+        if not ramayana and (number,i) in {(27,10),(30,9)}:action='twoCradles'
         if cast:last=cast
         out.append(Shot(realm,action,tuple(cast[:3]),mood,number or 0,i))
     return out

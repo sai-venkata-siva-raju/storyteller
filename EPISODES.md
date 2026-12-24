@@ -1,107 +1,153 @@
-# Mahabharata episode guide
+# Ramayanam episode guide
 
-An English retelling in 175 Shorts. Each row is one planned landscape compilation. Episode numbers link to the [script file](Mahabharata.txt) at each opening scene.
+A 100-episode Telugu retelling based primarily on the Valmiki Ramayana. The episodes follow the full narrative arc across the seven kandas, including Rama’s return, Sita’s later life, and Lava and Kusha. This is a concise retelling, not a verse-by-verse translation.
 
-The main story follows the Kuru family. Selected earlier lives and family histories appear as flashbacks. The final five episodes return to the frame story of the serpent sacrifice. Dialogue is dramatized, and some episodes draw on popular variants.
+## Episodes 1–10
 
-This is a selection from the epic. The Gita, the war, Bhishma’s teachings and the forest stories are condensed. For example, the pilgrimage accounts, the full debates on kingship and most of the Anugita are outside this series. Some people appear only in narration and share the existing scenery.
+| # | Story | Telugu title | Story focus |
+|---:|---|---|---|
+| 1 | [Narada Names Rama](Ramayana.txt#L1) | వాల్మీకి నారద సంభాషణ | Narada Names Rama |
+| 2 | [The First Verse](Ramayana.txt#L11) | వాల్మీకి తొలి శ్లోకం | The First Verse |
+| 3 | [A Kingdom Without an Heir](Ramayana.txt#L21) | వారసుడి కోసం యాగం | A Kingdom Without an Heir |
+| 4 | [The Sacred Offering](Ramayana.txt#L31) | దివ్య పాయసం | The Sacred Offering |
+| 5 | [Four Princes of Ayodhya](Ramayana.txt#L41) | సోదరుల బాల్యం | Four Princes of Ayodhya |
+| 6 | [The Sage's Request](Ramayana.txt#L51) | విశ్వామిత్రుని అభ్యర్థన | The Sage's Request |
+| 7 | [The Road of Mantras](Ramayana.txt#L61) | మంత్రవిద్యతో అడవిబాట | The Road of Mantras |
+| 8 | [Tataka's Challenge](Ramayana.txt#L71) | తాటక సంహారం | Tataka's Challenge |
+| 9 | [Vishwamitra's Sacrifice Stands](Ramayana.txt#L81) | యాగరక్షణ | Vishwamitra's Sacrifice Stands |
+| 10 | [Ahalya's Release](Ramayana.txt#L91) | అహల్య విముక్తి | Ahalya's Release |
 
-## The Kuru family, Ganga and Bhishma
+## Episodes 11–20
 
-| Batch | Episodes in order |
-|---|---|
-| 1 | [1. The Question That Began the Mahabharata](Mahabharata.txt#L1) · [2. The Eighth Child](Mahabharata.txt#L25) · [3. The Secret of the River](Mahabharata.txt#L43) · [4. A Wall of Arrows](Mahabharata.txt#L63) · [5. The Boy Who Counted Teeth](Mahabharata.txt#L81) |
-| 2 | [6. The Field Before the War](Mahabharata.txt#L99) · [7. The Ferryman's Daughter](Mahabharata.txt#L117) · [8. The Terrible Vow](Mahabharata.txt#L135) · [9. A Gift Without a Date](Mahabharata.txt#L155) · [10. Two Men With One Name](Mahabharata.txt#L173) |
-| 3 | [11. Three Brides and a Secret](Mahabharata.txt#L191) · [12. The Door Salva Closed](Mahabharata.txt#L209) · [13. A Teacher Draws His Bow](Mahabharata.txt#L227) · [14. Amba's Second Life](Mahabharata.txt#L245) · [15. The Promise in the Woods](Mahabharata.txt#L263) |
+| # | Story | Telugu title | Story focus |
+|---:|---|---|---|
+| 11 | [The Bow in Mithila](Ramayana.txt#L101) | మిథిలలో శివధనుస్సు | The Bow in Mithila |
+| 12 | [The Bow Breaks](Ramayana.txt#L111) | ధనుస్సు విరిచిన రాముడు | The Bow Breaks |
+| 13 | [Four Royal Weddings](Ramayana.txt#L121) | నాలుగు రాజవివాహాలు | Four Royal Weddings |
+| 14 | [Parashurama's Test](Ramayana.txt#L131) | పరశురాముని సవాలు | Parashurama's Test |
+| 15 | [The Brides Enter Ayodhya](Ramayana.txt#L141) | అయోధ్యకు తిరుగు | The Brides Enter Ayodhya |
+| 16 | [Rama Chosen as Heir](Ramayana.txt#L151) | రామ పట్టాభిషేక సంకల్పం | Rama Chosen as Heir |
+| 17 | [Kaikeyi's Two Boons](Ramayana.txt#L161) | కైకేయి రెండు వరాలు | Kaikeyi's Two Boons |
+| 18 | [The Exile Decree](Ramayana.txt#L171) | వనవాస ఆజ్ఞ | The Exile Decree |
+| 19 | [Rama Accepts the Forest](Ramayana.txt#L181) | వనవాసానికి రాముని సిద్ధత | Rama Accepts the Forest |
+| 20 | [Sita Chooses Exile](Ramayana.txt#L191) | సీత వనవాసానికి | Sita Chooses Exile |
 
-## The succession, Kunti and the birth of the cousins
+## Episodes 21–30
 
-| Batch | Episodes in order |
-|---|---|
-| 4 | [16. An Empty Throne](Mahabharata.txt#L279) · [17. The Son Who Came When Called](Mahabharata.txt#L297) · [18. Three Sons of the Palace](Mahabharata.txt#L315) · [19. The Punishment of a Child](Mahabharata.txt#L333) · [20. The Younger King's Crown](Mahabharata.txt#L351) |
-| 5 | [21. Gandhari's Blindfold](Mahabharata.txt#L369) · [22. The Daughter Given Away](Mahabharata.txt#L387) · [23. Kunti Calls the Sun](Mahabharata.txt#L403) · [24. The Basket on the Water](Mahabharata.txt#L421) · [25. The Last Hunt](Mahabharata.txt#L439) |
-| 6 | [26. A Prayer for Justice](Mahabharata.txt#L457) · [27. Two Cries in One Day](Mahabharata.txt#L473) · [28. A Father's First Refusal](Mahabharata.txt#L491) · [29. A Sister Among a Hundred](Mahabharata.txt#L507) · [30. Five Sons in the Hills](Mahabharata.txt#L523) |
+| # | Story | Telugu title | Story focus |
+|---:|---|---|---|
+| 21 | [Lakshmana's Vow](Ramayana.txt#L201) | లక్ష్మణుని ప్రతిజ్ఞ | Lakshmana's Vow |
+| 22 | [The People's Farewell](Ramayana.txt#L211) | ప్రజల వీడ్కోలు | The People's Farewell |
+| 23 | [Guha's Welcome](Ramayana.txt#L221) | గుహుని ఆతిథ్యం | Guha's Welcome |
+| 24 | [A Hut at Chitrakuta](Ramayana.txt#L231) | చిత్రకూట పర్ణశాల | A Hut at Chitrakuta |
+| 25 | [The King in Grief](Ramayana.txt#L241) | పుత్రవియోగంలో దశరథుడు | The King in Grief |
+| 26 | [Bharata Rejects the Crown](Ramayana.txt#L251) | భరతుని నిరాకరణ | Bharata Rejects the Crown |
+| 27 | [The Sandals on the Throne](Ramayana.txt#L261) | రాముని పాదుకల పాలన | The Sandals on the Throne |
+| 28 | [The Exiles Enter Dandaka](Ramayana.txt#L271) | దండకారణ్య ప్రవేశం | The Exiles Enter Dandaka |
+| 29 | [The Forest Hermitages](Ramayana.txt#L281) | మునులకు అభయం | The Forest Hermitages |
+| 30 | [The Gift of Agastya](Ramayana.txt#L291) | అగస్త్యుని ఆయుధాలు | The Gift of Agastya |
 
-## The princes, their teachers and Karna
+## Episodes 31–40
 
-| Batch | Episodes in order |
-|---|---|
-| 7 | [31. The Day Spring Turned](Mahabharata.txt#L541) · [32. A Game That Wasn't Funny](Mahabharata.txt#L559) · [33. The Poisoned Picnic](Mahabharata.txt#L577) · [34. Eight Days Missing](Mahabharata.txt#L595) · [35. The Ball in the Well](Mahabharata.txt#L613) |
-| 8 | [36. The Milk That Was Flour](Mahabharata.txt#L631) · [37. Two Water Pots](Mahabharata.txt#L649) · [38. Dinner in the Dark](Mahabharata.txt#L665) · [39. The Bird in the Tree](Mahabharata.txt#L683) · [40. A Master Made of Clay](Mahabharata.txt#L701) |
-| 9 | [41. The Price of a Lesson](Mahabharata.txt#L719) · [42. The Teacher Karna Wanted](Mahabharata.txt#L737) · [43. An Arrow Sent Astray](Mahabharata.txt#L753) · [44. A Student Who Wouldn't Move](Mahabharata.txt#L769) · [45. The Stranger at the Arena](Mahabharata.txt#L787) |
-| 10 | [46. A Kingdom in a Minute](Mahabharata.txt#L805) · [47. A Father's Dusty Feet](Mahabharata.txt#L825) · [48. Half a Kingdom](Mahabharata.txt#L841) · [49. A Festival Invitation](Mahabharata.txt#L859) · [50. Vidura's Riddle](Mahabharata.txt#L875) |
+| # | Story | Telugu title | Story focus |
+|---:|---|---|---|
+| 31 | [Surpanakha's Desire](Ramayana.txt#L301) | శూర్పణఖ రాముని కలిసింది | Surpanakha's Desire |
+| 32 | [Khara's Defeat](Ramayana.txt#L311) | ఖరదూషణుల సంహారం | Khara's Defeat |
+| 33 | [Ravana's Plot and the Golden Deer](Ramayana.txt#L321) | మాయామృగం, రావణుని పథకం | Ravana's Plot and the Golden Deer |
+| 34 | [The Cry in the Woods](Ramayana.txt#L331) | మాయాకేక | The Cry in the Woods |
+| 35 | [Ravana at the Hermitage](Ramayana.txt#L341) | సీతాపహరణం | Ravana at the Hermitage |
+| 36 | [Jatayu's Brave Stand](Ramayana.txt#L351) | జటాయువు పోరాటం | Jatayu's Brave Stand |
+| 37 | [The Empty Hut](Ramayana.txt#L361) | శూన్యమైన పర్ణశాల | The Empty Hut |
+| 38 | [Jatayu's Last Message](Ramayana.txt#L371) | జటాయువు చివరి సందేశం | Jatayu's Last Message |
+| 39 | [The Search Southward](Ramayana.txt#L381) | దక్షిణ దిశలో అన్వేషణ | The Search Southward |
+| 40 | [Kabandha's Counsel](Ramayana.txt#L391) | కబంధుని మార్గదర్శనం | Kabandha's Counsel |
 
-## Escape, Draupadi and the new kingdom
+## Episodes 41–50
 
-| Batch | Episodes in order |
-|---|---|
-| 11 | [51. The House of Lac](Mahabharata.txt#L893) · [52. The Woman Under the Tree](Mahabharata.txt#L911) · [53. A Promise in the Hills](Mahabharata.txt#L927) · [54. One Cart of Food](Mahabharata.txt#L943) · [55. A Daughter From the Fire](Mahabharata.txt#L961) |
-| 12 | [56. The Archer in Plain Clothes](Mahabharata.txt#L979) · [57. The Words Kunti Couldn't Recall](Mahabharata.txt#L997) · [58. Half a Kingdom of Dust](Mahabharata.txt#L1015) · [59. A Door Arjuna Had to Open](Mahabharata.txt#L1033) · [60. A Princess Below the River](Mahabharata.txt#L1051) |
-| 13 | [61. A Son Who Stayed Behind](Mahabharata.txt#L1067) · [62. The Bride in the Chariot](Mahabharata.txt#L1083) · [63. A Bow for a Burning Forest](Mahabharata.txt#L1101) · [64. A King Behind Bars](Mahabharata.txt#L1119) · [65. The Two Halves](Mahabharata.txt#L1137) |
+| # | Story | Telugu title | Story focus |
+|---:|---|---|---|
+| 41 | [Sage Sabari's Welcome](Ramayana.txt#L401) | శబరి భక్తి | Sage Sabari's Welcome |
+| 42 | [The Lonely King](Ramayana.txt#L411) | ఋష్యమూకపై సుగ్రీవుడు | The Lonely King |
+| 43 | [Hanuman Meets Rama](Ramayana.txt#L421) | హనుమంతుని తొలి కలయిక | Hanuman Meets Rama |
+| 44 | [An Alliance by Fire](Ramayana.txt#L431) | అగ్ని సాక్షిగా మైత్రి | An Alliance by Fire |
+| 45 | [Sugreeva's Wound](Ramayana.txt#L441) | సుగ్రీవుని వ్యథ | Sugreeva's Wound |
+| 46 | [The Test of Strength](Ramayana.txt#L451) | రాముని బలపరీక్ష | The Test of Strength |
+| 47 | [The First Challenge](Ramayana.txt#L461) | మొదటి ద్వంద్వం | The First Challenge |
+| 48 | [Vali Falls](Ramayana.txt#L471) | వాలి పతనం | Vali Falls |
+| 49 | [Tara's Grief](Ramayana.txt#L481) | తార విలాపం | Tara's Grief |
+| 50 | [The Monsoon Wait](Ramayana.txt#L491) | వర్షాకాల నిరీక్షణ | The Monsoon Wait |
 
-## The royal sacrifice and the dice game
+## Episodes 51–60
 
-| Batch | Episodes in order |
-|---|---|
-| 14 | [66. The Hundredth Insult](Mahabharata.txt#L1153) · [67. Water Under Glass](Mahabharata.txt#L1171) · [68. An Invitation to Lose](Mahabharata.txt#L1189) · [69. The Last Stake](Mahabharata.txt#L1207) · [70. The Question in the Hall](Mahabharata.txt#L1227) |
-| 15 | [71. One Voice Against the Hall](Mahabharata.txt#L1245) · [72. Cloth Without End](Mahabharata.txt#L1263) · [73. The Third Wish](Mahabharata.txt#L1281) · [74. One Throw for Thirteen Years](Mahabharata.txt#L1299) · [75. The Bowl That Fed a Forest](Mahabharata.txt#L1317) |
+| # | Story | Telugu title | Story focus |
+|---:|---|---|---|
+| 51 | [The Search Begins](Ramayana.txt#L501) | నలుదిక్కుల అన్వేషణ | The Search Begins |
+| 52 | [The Southern Search](Ramayana.txt#L511) | దక్షిణ సముద్రతీరం | The Southern Search |
+| 53 | [Sampati's Vision](Ramayana.txt#L521) | సంపాతి తెలిపిన జాడ | Sampati's Vision |
+| 54 | [The Strength Within](Ramayana.txt#L531) | హనుమంతుని శక్తి జాగృతి | The Strength Within |
+| 55 | [The Leap to Lanka](Ramayana.txt#L541) | లంకకు మహాదూకుడు | The Leap to Lanka |
+| 56 | [Hanuman Finds the Ashoka Grove](Ramayana.txt#L551) | కాపలాలో లంక | Hanuman Finds the Ashoka Grove |
+| 57 | [Sita in the Ashoka Grove](Ramayana.txt#L561) | అశోకవనంలో సీత | Sita in the Ashoka Grove |
+| 58 | [The Messenger's Choice](Ramayana.txt#L571) | సీతను వెంట తీసుకెళ్లే ప్రతిపాదన | The Messenger's Choice |
+| 59 | [The Grove in Flames](Ramayana.txt#L581) | లంకలో హనుమంతుని వీరత్వం | The Grove in Flames |
+| 60 | [A Burning Warning](Ramayana.txt#L591) | లంకాదహనం | A Burning Warning |
 
-## Exile, Nala and Damayanti, Savitri and the lake
+## Episodes 61–70
 
-| Batch | Episodes in order |
-|---|---|
-| 16 | [76. An Earlier Game of Dice](Mahabharata.txt#L1335) · [77. Five Identical Bridegrooms](Mahabharata.txt#L1351) · [78. A Blanket Cut in Two](Mahabharata.txt#L1367) · [79. The Wedding That Never Was](Mahabharata.txt#L1383) · [80. The Sound of Home](Mahabharata.txt#L1399) |
-| 17 | [81. Two Arrows and a Hunter](Mahabharata.txt#L1415) · [82. The Tail Across the Path](Mahabharata.txt#L1433) · [83. When Hanuman Grew](Mahabharata.txt#L1451) · [84. The Rescuer Nobody Wanted](Mahabharata.txt#L1467) · [85. One Last Morsel](Mahabharata.txt#L1485) |
-| 18 | [86. A Husband With One Year](Mahabharata.txt#L1503) · [87. The Woman Who Followed Death](Mahabharata.txt#L1519) · [88. The Promise Yama Kept](Mahabharata.txt#L1535) · [89. The Gift That Left a Scar](Mahabharata.txt#L1551) · [90. A Kidnapper Set Free](Mahabharata.txt#L1569) |
-| 19 | [91. A Boon With One Exception](Mahabharata.txt#L1585) · [92. The Brothers Who Drank](Mahabharata.txt#L1601) · [93. The Greatest Wonder](Mahabharata.txt#L1619) · [94. The Brother He Chose](Mahabharata.txt#L1639) · [95. The Weapons in the Tree](Mahabharata.txt#L1657) |
+| # | Story | Telugu title | Story focus |
+|---:|---|---|---|
+| 61 | [The News of Sita](Ramayana.txt#L601) | సీతవార్త | The News of Sita |
+| 62 | [The March to the Sea](Ramayana.txt#L611) | సముద్రతీరానికి సేన | The March to the Sea |
+| 63 | [Vibhishana Seeks Refuge](Ramayana.txt#L621) | విభీషణునికి అభయం | Vibhishana Seeks Refuge |
+| 64 | [The Bridge of Stones](Ramayana.txt#L631) | సముద్రంపై సేతువు | The Bridge of Stones |
+| 65 | [Across the Ocean](Ramayana.txt#L641) | సేతువు దాటి లంకకు | Across the Ocean |
+| 66 | [The Last Offer](Ramayana.txt#L651) | అంగదుని శాంతి సందేశం | The Last Offer |
+| 67 | [Lanka's Gates Open](Ramayana.txt#L661) | లంక యుద్ధారంభం | Lanka's Gates Open |
+| 68 | [Indrajit's Illusion](Ramayana.txt#L671) | ఇంద్రజిత్తు నాగాస్త్రం | Indrajit's Illusion |
+| 69 | [Kumbhakarna Awakes](Ramayana.txt#L681) | కుంభకర్ణుని మేల్కొలుపు | Kumbhakarna Awakes |
+| 70 | [The Giant Falls](Ramayana.txt#L691) | కుంభకర్ణుని అంతం | The Giant Falls |
 
-## Virata, the peace mission and the armies
+## Episodes 71–80
 
-| Batch | Episodes in order |
-|---|---|
-| 20 | [96. Six Strangers at Court](Mahabharata.txt#L1673) · [97. The Empty Dance Hall](Mahabharata.txt#L1691) · [98. The Prince Who Ran](Mahabharata.txt#L1709) · [99. The Sound of Gandiva](Mahabharata.txt#L1727) · [100. A Different Bridegroom](Mahabharata.txt#L1745) |
-| 21 | [101. A Host in Disguise](Mahabharata.txt#L1763) · [102. Two Visitors at Dawn](Mahabharata.txt#L1779) · [103. Five Villages](Mahabharata.txt#L1797) · [104. The Meal Krishna Chose](Mahabharata.txt#L1815) · [105. The Man They Tried to Arrest](Mahabharata.txt#L1831) |
-| 22 | [106. The Crown Karna Refused](Mahabharata.txt#L1849) · [107. A Mother's Five Sons](Mahabharata.txt#L1867) · [108. The Eyes of Sanjaya](Mahabharata.txt#L1885) · [109. A Plough Left Out of War](Mahabharata.txt#L1901) · [110. Between Two Armies](Mahabharata.txt#L1917) |
+| # | Story | Telugu title | Story focus |
+|---:|---|---|---|
+| 71 | [The Healer's Herb](Ramayana.txt#L701) | లక్ష్మణునికి సంజీవని | The Healer's Herb |
+| 72 | [Lakshmana Rises](Ramayana.txt#L711) | లక్ష్మణునికి జీవం | Lakshmana Rises |
+| 73 | [Indrajit's Secret Rite](Ramayana.txt#L721) | నికుంభిల యాగ రహస్యం | Indrajit's Secret Rite |
+| 74 | [Indrajit Defeated](Ramayana.txt#L731) | ఇంద్రజిత్తు వధ | Indrajit Defeated |
+| 75 | [Ravana's Sorrow](Ramayana.txt#L741) | ఇంద్రజిత్తుపై రావణుని శోకం | Ravana's Sorrow |
+| 76 | [The Final Duel Begins](Ramayana.txt#L751) | రామరావణుల తుది సమరం | The Final Duel Begins |
+| 77 | [Ravana's Last Stand](Ramayana.txt#L761) | రావణుని చివరి పోరాటం | Ravana's Last Stand |
+| 78 | [The Fall of Ravana](Ramayana.txt#L771) | రావణుని పతనం | The Fall of Ravana |
+| 79 | [Mandodari's Lament](Ramayana.txt#L781) | మండోదరి విలాపం | Mandodari's Lament |
+| 80 | [Vibhishana Crowned](Ramayana.txt#L791) | విభీషణుని పట్టాభిషేకం | Vibhishana Crowned |
 
-## The Gita and the opening battles
+## Episodes 81–90
 
-| Batch | Episodes in order |
-|---|---|
-| 23 | [111. The Work in Your Hands](Mahabharata.txt#L1935) · [112. The Mind and the Wind](Mahabharata.txt#L1953) · [113. A Leaf and a Little Water](Mahabharata.txt#L1969) · [114. The Face of Time](Mahabharata.txt#L1985) · [115. A Walk Across Enemy Lines](Mahabharata.txt#L2003) |
-| 24 | [116. The First Empty Seats](Mahabharata.txt#L2021) · [117. The Son of the River](Mahabharata.txt#L2039) · [118. When Krishna Charged](Mahabharata.txt#L2055) · [119. The Secret Bhishma Shared](Mahabharata.txt#L2073) · [120. A Bed Above the Earth](Mahabharata.txt#L2089) |
-| 25 | [121. A Pillow Fit for a Warrior](Mahabharata.txt#L2107) · [122. The Visitor After Dark](Mahabharata.txt#L2125) · [123. The Commander's Condition](Mahabharata.txt#L2141) · [124. The Way Into the Wheel](Mahabharata.txt#L2159) · [125. The Broken Chariot Wheel](Mahabharata.txt#L2177) |
+| # | Story | Telugu title | Story focus |
+|---:|---|---|---|
+| 81 | [Sita's Ordeal](Ramayana.txt#L801) | సీత అగ్నిప్రవేశం | Sita's Ordeal |
+| 82 | [The Gods Reveal Rama's Purpose](Ramayana.txt#L811) | రాముని దివ్యస్వరూపం | The Gods Reveal Rama's Purpose |
+| 83 | [Leaving Lanka for Ayodhya](Ramayana.txt#L821) | అయోధ్యకు ప్రయాణం | Leaving Lanka for Ayodhya |
+| 84 | [Hanuman's Good News](Ramayana.txt#L831) | భరతునికి శుభవార్త | Hanuman's Good News |
+| 85 | [Bharata Welcomes Rama](Ramayana.txt#L841) | అయోధ్యలో సోదరుల కలయిక | Bharata Welcomes Rama |
+| 86 | [The Coronation](Ramayana.txt#L851) | రామసీతల పట్టాభిషేకం | The Coronation |
+| 87 | [Ayodhya Under Rama's Rule](Ramayana.txt#L861) | రామరాజ్య సుభిక్షం | Ayodhya Under Rama's Rule |
+| 88 | [The Rumor in Ayodhya](Ramayana.txt#L871) | సీతపై అపవాదు | The Rumor in Ayodhya |
+| 89 | [Sita Leaves the City](Ramayana.txt#L881) | వాల్మీకి ఆశ్రమానికి సీత | Sita Leaves the City |
+| 90 | [The Twins Are Born](Ramayana.txt#L891) | లవకుశుల జననం | The Twins Are Born |
 
-## Jayadratha, Drona and Karna
+## Episodes 91–100
 
-| Batch | Episodes in order |
-|---|---|
-| 26 | [126. A Deadline at Sunset](Mahabharata.txt#L2195) · [127. A Pause for the Horses](Mahabharata.txt#L2213) · [128. The Disciple Who Went After Him](Mahabharata.txt#L2231) · [129. The Brother Bhima Mourned](Mahabharata.txt#L2247) · [130. A Sword Above Satyaki](Mahabharata.txt#L2263) |
-| 27 | [131. The Sun Appears Again](Mahabharata.txt#L2281) · [132. The Spear Meant for Arjuna](Mahabharata.txt#L2299) · [133. The Half Truth](Mahabharata.txt#L2317) · [134. A Weapon That Fed on Anger](Mahabharata.txt#L2335) · [135. The Enemy at the Reins](Mahabharata.txt#L2351) |
-| 28 | [136. The Vow in the Dice Hall](Mahabharata.txt#L2369) · [137. The Arrow That Took a Crown](Mahabharata.txt#L2387) · [138. A Wheel in the Mud](Mahabharata.txt#L2405) · [139. The Last Throw of Shakuni](Mahabharata.txt#L2423) · [140. The King Beneath the Lake](Mahabharata.txt#L2441) |
-
-## The end of the war and its cost
-
-| Batch | Episodes in order |
-|---|---|
-| 29 | [141. The Blow Below the Belt](Mahabharata.txt#L2457) · [142. A Teacher Returns](Mahabharata.txt#L2473) · [143. An Owl in the Dark](Mahabharata.txt#L2489) · [144. The Five Empty Beds](Mahabharata.txt#L2505) · [145. Weapons That Could Not Meet](Mahabharata.txt#L2521) |
-| 30 | [146. A Jewel and a Curse](Mahabharata.txt#L2539) · [147. An Embrace of Iron](Mahabharata.txt#L2557) · [148. Gandhari's Curse](Mahabharata.txt#L2573) · [149. Water for an Elder Brother](Mahabharata.txt#L2591) · [150. The King Who Wanted to Leave](Mahabharata.txt#L2607) |
-
-## Bhishma’s teachings, the heir and the elders
-
-| Batch | Episodes in order |
-|---|---|
-| 31 | [151. A King's First Duty](Mahabharata.txt#L2625) · [152. A Thousand Names](Mahabharata.txt#L2643) · [153. The Hour He Chose](Mahabharata.txt#L2659) · [154. A Cry in the Palace](Mahabharata.txt#L2675) · [155. A Sister at the Gates](Mahabharata.txt#L2693) |
-| 32 | [156. The Horse and the Son](Mahabharata.txt#L2709) · [157. A Handful of Grain](Mahabharata.txt#L2727) · [158. Three Elders Leave Home](Mahabharata.txt#L2743) · [159. Vidura's Last Gift](Mahabharata.txt#L2759) · [160. The Night the Dead Returned](Mahabharata.txt#L2775) |
-
-## Krishna’s departure and the final journey
-
-| Batch | Episodes in order |
-|---|---|
-| 33 | [161. The Iron Pestle](Mahabharata.txt#L2793) · [162. The Last Evening by the Sea](Mahabharata.txt#L2811) · [163. The Brother Beside the Sea](Mahabharata.txt#L2827) · [164. The Hunter and the Arrow](Mahabharata.txt#L2843) · [165. The Bow That Fell Silent](Mahabharata.txt#L2859) |
-| 34 | [166. The Last Walk](Mahabharata.txt#L2877) · [167. The First to Fall](Mahabharata.txt#L2893) · [168. Bhima's Last Question](Mahabharata.txt#L2911) · [169. A Dog at Heaven's Gate](Mahabharata.txt#L2929) · [170. The Last Test of a King](Mahabharata.txt#L2947) |
-
-## Parikshit, Janamejaya and the telling of the epic
-
-| Batch | Episodes in order |
-|---|---|
-| 35 | [171. The King and the Silent Sage](Mahabharata.txt#L2965) · [172. The Seventh Day](Mahabharata.txt#L2981) · [173. A Fire for Every Serpent](Mahabharata.txt#L2997) · [174. The Gift That Stopped the Fire](Mahabharata.txt#L3013) · [175. The Question Comes Home](Mahabharata.txt#L3031) |
+| # | Story | Telugu title | Story focus |
+|---:|---|---|---|
+| 91 | [The Song of Rama](Ramayana.txt#L901) | లవకుశులకు రామాయణ విద్య | The Song of Rama |
+| 92 | [The Horse of the Sacrifice](Ramayana.txt#L911) | అశ్వమేధ యాగం | The Horse of the Sacrifice |
+| 93 | [The Twins Challenge the Army](Ramayana.txt#L921) | యాగాశ్వాన్ని ఆపిన కవలలు | The Twins Challenge the Army |
+| 94 | [The King Hears the Song](Ramayana.txt#L931) | రామసభలో రామాయణ గానం | The King Hears the Song |
+| 95 | [Sita's Final Witness](Ramayana.txt#L941) | సీత భూమాతను కోరింది | Sita's Final Witness |
+| 96 | [The Twins Stay with Rama](Ramayana.txt#L951) | అయోధ్యలో లవకుశులు | The Twins Stay with Rama |
+| 97 | [Lava and Kusha Learn the King's Duties](Ramayana.txt#L961) | రాముని ధర్మపాలన | Lava and Kusha Learn the King's Duties |
+| 98 | [Rama Turns Toward the Sarayu](Ramayana.txt#L971) | రాముని అంతిమ ప్రయాణం | Rama Turns Toward the Sarayu |
+| 99 | [The Sarayu's Embrace](Ramayana.txt#L981) | సరయూలో రాముని ప్రస్థానం | The Sarayu's Embrace |
+| 100 | [Valmiki's Song Endures](Ramayana.txt#L991) | తరతరాలకు రామకథ | Valmiki's Song Endures |

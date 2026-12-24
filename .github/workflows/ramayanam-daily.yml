@@ -1,4 +1,4 @@
-name: Daily Mahabharata
+name: Daily Ramayanam
 
 on:
   workflow_call:
@@ -6,10 +6,12 @@ on:
   push:
     branches: [main]
     paths:
-      - .github/workflows/mahabharata-daily.yml
+      - .github/workflows/ramayanam-daily.yml
       - .github/workflows/release-clock.yml
       - '.engine/**'
-      - telugu.json
+      - Ramayana.txt
+      - ramayana_te.json
+      - ramayana_topics.json
       - bhaagalu.py
       - test_telugu.py
       - test_motion.py
@@ -17,6 +19,7 @@ on:
       - storypot.py
       - daily.py
       - automate.py
+      - bhaagalu.py
       - publish_schedule.py
       - test_publish_schedule.py
   workflow_dispatch:
@@ -30,7 +33,7 @@ on:
         type: boolean
         default: false
       episode:
-        description: Episode • Enter a number from 1 to 175, e.g. 12, or leave blank for the next pending episode. The script is already saved.
+        description: Ramayanam episode number from 1 to 100, or leave blank for the next pending episode
         type: string
         required: false
       batch_size:
@@ -111,7 +114,7 @@ jobs:
     permissions:
       contents: write
     concurrency:
-      group: mahabharata-uploads
+      group: ramayanam-uploads
       cancel-in-progress: false
     # Recheck main after acquiring the upload lock in case another run finished.
     runs-on: ubuntu-24.04

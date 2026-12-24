@@ -1,0 +1,702 @@
+[
+  {
+    "number": 1,
+    "title": "Narada Names Rama",
+    "title_te": "వాల్మీకి నారద సంభాషణ",
+    "topic": "Narada Names Rama",
+    "hook": "సత్యం, కరుణలో నిలిచిన రాముని నారదుడు వివరించాడు."
+  },
+  {
+    "number": 2,
+    "title": "The First Verse",
+    "title_te": "వాల్మీకి తొలి శ్లోకం",
+    "topic": "The First Verse",
+    "hook": "వేటగాడి బాణం పక్షిజంటను విడదీసింది."
+  },
+  {
+    "number": 3,
+    "title": "A Kingdom Without an Heir",
+    "title_te": "వారసుడి కోసం యాగం",
+    "topic": "A Kingdom Without an Heir",
+    "hook": "వంశం గురించిన నా చింతను రాణులూ పంచుకున్నారు."
+  },
+  {
+    "number": 4,
+    "title": "The Sacred Offering",
+    "title_te": "దివ్య పాయసం",
+    "topic": "The Sacred Offering",
+    "hook": "శుభసూచకాల మధ్య కౌసల్య రాముణ్ణి ఎత్తుకుంది."
+  },
+  {
+    "number": 5,
+    "title": "Four Princes of Ayodhya",
+    "title_te": "సోదరుల బాల్యం",
+    "topic": "Four Princes of Ayodhya",
+    "hook": "లక్ష్మణుడు భక్తితో రాముని ప్రతి అడుగును గమనించాడు."
+  },
+  {
+    "number": 6,
+    "title": "The Sage's Request",
+    "title_te": "విశ్వామిత్రుని అభ్యర్థన",
+    "topic": "The Sage's Request",
+    "hook": "తాటక, ఆమె అనుచరులు అరణ్య యాగాలను భంగం చేస్తున్నారు."
+  },
+  {
+    "number": 7,
+    "title": "The Road of Mantras",
+    "title_te": "మంత్రవిద్యతో అడవిబాట",
+    "topic": "The Road of Mantras",
+    "hook": "విశ్వామిత్రుడు ప్రయాణానికి బాల, అతిబల విద్యలు నేర్పాడు."
+  },
+  {
+    "number": 8,
+    "title": "Tataka's Challenge",
+    "title_te": "తాటక సంహారం",
+    "topic": "Tataka's Challenge",
+    "hook": "వారిని ఆపేందుకు తాటక పొదల్లోంచి దూసుకొచ్చింది."
+  },
+  {
+    "number": 9,
+    "title": "Vishwamitra's Sacrifice Stands",
+    "title_te": "యాగరక్షణ",
+    "topic": "Vishwamitra's Sacrifice Stands",
+    "hook": "రాక్షసులు యాగవేదికపై రక్తం, మలినం విసిరారు."
+  },
+  {
+    "number": 10,
+    "title": "Ahalya's Release",
+    "title_te": "అహల్య విముక్తి",
+    "topic": "Ahalya's Release",
+    "hook": "నిశ్శబ్ద ఆశ్రమం అహల్యకు శాపాశ్రయమని ఋషి తెలిపాడు."
+  },
+  {
+    "number": 11,
+    "title": "The Bow in Mithila",
+    "title_te": "మిథిలలో శివధనుస్సు",
+    "topic": "The Bow in Mithila",
+    "hook": "బాల్యంలో సీత మా ఇంట్లో ఈ ధనుస్సును కనుగొంది."
+  },
+  {
+    "number": 12,
+    "title": "The Bow Breaks",
+    "title_te": "ధనుస్సు విరిచిన రాముడు",
+    "topic": "The Bow Breaks",
+    "hook": "రాముడు ఎత్తగానే పురాతన ధనుస్సు గర్జించింది."
+  },
+  {
+    "number": 13,
+    "title": "Four Royal Weddings",
+    "title_te": "నాలుగు రాజవివాహాలు",
+    "topic": "Four Royal Weddings",
+    "hook": "భరతుడు మాండవిని వివాహమాడి ఆనందంలో భాగమయ్యాడు."
+  },
+  {
+    "number": 14,
+    "title": "Parashurama's Test",
+    "title_te": "పరశురాముని సవాలు",
+    "topic": "Parashurama's Test",
+    "hook": "విరిగిన ధనుస్సు నా ఆగ్రహాన్ని రేపింది."
+  },
+  {
+    "number": 15,
+    "title": "The Brides Enter Ayodhya",
+    "title_te": "అయోధ్యకు తిరుగు",
+    "topic": "The Brides Enter Ayodhya",
+    "hook": "దీపాలు, సంగీతంతో నగరం వధువులకు స్వాగతం పలికింది."
+  },
+  {
+    "number": 16,
+    "title": "Rama Chosen as Heir",
+    "title_te": "రామ పట్టాభిషేక సంకల్పం",
+    "topic": "Rama Chosen as Heir",
+    "hook": "రాముడు రాజ్యంలోని ప్రతి హృదయాన్ని గెలిచాడు."
+  },
+  {
+    "number": 17,
+    "title": "Kaikeyi's Two Boons",
+    "title_te": "కైకేయి రెండు వరాలు",
+    "topic": "Kaikeyi's Two Boons",
+    "hook": "కేకయంలో భరతుడు లేడని మంథర కైకేయికి గుర్తుచేసింది."
+  },
+  {
+    "number": 18,
+    "title": "The Exile Decree",
+    "title_te": "వనవాస ఆజ్ఞ",
+    "topic": "The Exile Decree",
+    "hook": "భరతుని పట్టాభిషేకం, రాముని వనవాసం కోరాను."
+  },
+  {
+    "number": 19,
+    "title": "Rama Accepts the Forest",
+    "title_te": "వనవాసానికి రాముని సిద్ధత",
+    "topic": "Rama Accepts the Forest",
+    "hook": "రామా, నీ కళ్లలోకి చూడలేకపోతున్నాను."
+  },
+  {
+    "number": 20,
+    "title": "Sita Chooses Exile",
+    "title_te": "సీత వనవాసానికి",
+    "topic": "Sita Chooses Exile",
+    "hook": "నీవు లేని రాజభవన గోడలు నాకు ఓదార్పివ్వవు."
+  },
+  {
+    "number": 21,
+    "title": "Lakshmana's Vow",
+    "title_te": "లక్ష్మణుని ప్రతిజ్ఞ",
+    "topic": "Lakshmana's Vow",
+    "hook": "విల్లు మోసి మీ దారిని కాపాడనివ్వండి."
+  },
+  {
+    "number": 22,
+    "title": "The People's Farewell",
+    "title_te": "ప్రజల వీడ్కోలు",
+    "topic": "The People's Farewell",
+    "hook": "ప్రజలు గుర్రాలను విడిచిపెట్టి దారివెంట విలపించారు."
+  },
+  {
+    "number": 23,
+    "title": "Guha's Welcome",
+    "title_te": "గుహుని ఆతిథ్యం",
+    "topic": "Guha's Welcome",
+    "hook": "మీ పడవను కాపాడి బంధువుల్లా ఆహ్వానిస్తాను."
+  },
+  {
+    "number": 24,
+    "title": "A Hut at Chitrakuta",
+    "title_te": "చిత్రకూట పర్ణశాల",
+    "topic": "A Hut at Chitrakuta",
+    "hook": "లక్ష్మణుడు కలప, ఆకులతో గుడిసె నిర్మించాడు."
+  },
+  {
+    "number": 25,
+    "title": "The King in Grief",
+    "title_te": "పుత్రవియోగంలో దశరథుడు",
+    "topic": "The King in Grief",
+    "hook": "చీకట్లో శబ్దాన్ని మృగమని పొరపడ్డాను."
+  },
+  {
+    "number": 26,
+    "title": "Bharata Rejects the Crown",
+    "title_te": "భరతుని నిరాకరణ",
+    "topic": "Bharata Rejects the Crown",
+    "hook": "నా తల్లి కఠినమైన కోరికతో వచ్చిన లాభం నాకు వద్దు."
+  },
+  {
+    "number": 27,
+    "title": "The Sandals on the Throne",
+    "title_te": "రాముని పాదుకల పాలన",
+    "topic": "The Sandals on the Throne",
+    "hook": "పద్నాలుగేళ్లు పూర్తయ్యాక తప్పక తిరిగి రా."
+  },
+  {
+    "number": 28,
+    "title": "The Exiles Enter Dandaka",
+    "title_te": "దండకారణ్య ప్రవేశం",
+    "topic": "The Exiles Enter Dandaka",
+    "hook": "అతిథుల రాకతో చిత్రకూట మునులకు అంతరాయం కలిగింది."
+  },
+  {
+    "number": 29,
+    "title": "The Forest Hermitages",
+    "title_te": "మునులకు అభయం",
+    "topic": "The Forest Hermitages",
+    "hook": "ఖరుని అనుచరులు మా యాగాలను ప్రమాదంలో పడేశారు."
+  },
+  {
+    "number": 30,
+    "title": "The Gift of Agastya",
+    "title_te": "అగస్త్యుని ఆయుధాలు",
+    "topic": "The Gift of Agastya",
+    "hook": "నాకు అప్పగించిన విల్లు, బాణాలు, ఖడ్గం స్వీకరించు."
+  },
+  {
+    "number": 31,
+    "title": "Surpanakha's Desire",
+    "title_te": "శూర్పణఖ రాముని కలిసింది",
+    "topic": "Surpanakha's Desire",
+    "hook": "రామా, నీ రూపం నా మనసును ఆకర్షించింది."
+  },
+  {
+    "number": 32,
+    "title": "Khara's Defeat",
+    "title_te": "ఖరదూషణుల సంహారం",
+    "topic": "Khara's Defeat",
+    "hook": "నా సోదరి అవమానానికి మూల్యం చెల్లిస్తావు."
+  },
+  {
+    "number": 33,
+    "title": "Ravana's Plot and the Golden Deer",
+    "title_te": "మాయామృగం, రావణుని పథకం",
+    "topic": "Ravana's Plot and the Golden Deer",
+    "hook": "రాముని బాణం నన్నొకసారి సముద్రం అవతలకు విసిరింది."
+  },
+  {
+    "number": 34,
+    "title": "The Cry in the Woods",
+    "title_te": "మాయాకేక",
+    "topic": "The Cry in the Woods",
+    "hook": "అడవిలోంచి లక్ష్మణా రక్షించు అనే స్వరం వినిపించింది."
+  },
+  {
+    "number": 35,
+    "title": "Ravana at the Hermitage",
+    "title_te": "సీతాపహరణం",
+    "topic": "Ravana at the Hermitage",
+    "hook": "ఒంటరిగా ఉన్నావు; నాతో లంకకు రావాలి."
+  },
+  {
+    "number": 36,
+    "title": "Jatayu's Brave Stand",
+    "title_te": "జటాయువు పోరాటం",
+    "topic": "Jatayu's Brave Stand",
+    "hook": "నేను దశరథుని మిత్రుణ్ణి; రాజకుమారిని విడిచిపెట్టు."
+  },
+  {
+    "number": 37,
+    "title": "The Empty Hut",
+    "title_te": "శూన్యమైన పర్ణశాల",
+    "topic": "The Empty Hut",
+    "hook": "విరిగిన కొమ్మల దగ్గర సీత అడుగుజాడలు ఆగిపోయాయి."
+  },
+  {
+    "number": 38,
+    "title": "Jatayu's Last Message",
+    "title_te": "జటాయువు చివరి సందేశం",
+    "topic": "Jatayu's Last Message",
+    "hook": "పది తలల రావణుడు సీతను దక్షిణంగా తీసుకెళ్లాడు."
+  },
+  {
+    "number": 39,
+    "title": "The Search Southward",
+    "title_te": "దక్షిణ దిశలో అన్వేషణ",
+    "topic": "The Search Southward",
+    "hook": "గుహలు, కొండచరియల్లో వారు జాడ వెతికారు."
+  },
+  {
+    "number": 40,
+    "title": "Kabandha's Counsel",
+    "title_te": "కబంధుని మార్గదర్శనం",
+    "topic": "Kabandha's Counsel",
+    "hook": "ఈ శాపగ్రస్త దేహాన్ని దహించి నా ఆత్మకు విముక్తి కలిగించండి."
+  },
+  {
+    "number": 41,
+    "title": "Sage Sabari's Welcome",
+    "title_te": "శబరి భక్తి",
+    "topic": "Sage Sabari's Welcome",
+    "hook": "నీవు ఆశ్రమానికి వస్తావని గురువులు చెప్పారు."
+  },
+  {
+    "number": 42,
+    "title": "The Lonely King",
+    "title_te": "ఋష్యమూకపై సుగ్రీవుడు",
+    "topic": "The Lonely King",
+    "hook": "ఆ విల్లు వాలి గూఢచారులవై ఉండవచ్చు."
+  },
+  {
+    "number": 43,
+    "title": "Hanuman Meets Rama",
+    "title_te": "హనుమంతుని తొలి కలయిక",
+    "topic": "Hanuman Meets Rama",
+    "hook": "సీతకోసం నీ దుఃఖం ప్రతి మాటలో తెలుస్తోంది."
+  },
+  {
+    "number": 44,
+    "title": "An Alliance by Fire",
+    "title_te": "అగ్ని సాక్షిగా మైత్రి",
+    "topic": "An Alliance by Fire",
+    "hook": "నేను అందించే మైత్రికి అగ్ని సాక్షిగా ఉండుగాక."
+  },
+  {
+    "number": 45,
+    "title": "Sugreeva's Wound",
+    "title_te": "సుగ్రీవుని వ్యథ",
+    "topic": "Sugreeva's Wound",
+    "hook": "వాలి ప్రాణాలతో బయటకొచ్చి నన్ను ద్రోహి అన్నాడు."
+  },
+  {
+    "number": 46,
+    "title": "The Test of Strength",
+    "title_te": "రాముని బలపరీక్ష",
+    "topic": "The Test of Strength",
+    "hook": "వాలి ఒక దెబ్బతో ఈ చెట్లను పడగొట్టాడు."
+  },
+  {
+    "number": 47,
+    "title": "The First Challenge",
+    "title_te": "మొదటి ద్వంద్వం",
+    "topic": "The First Challenge",
+    "hook": "వాలీ, బయటికి రా; నగరం ముందు నన్ను ఎదుర్కో."
+  },
+  {
+    "number": 48,
+    "title": "Vali Falls",
+    "title_te": "వాలి పతనం",
+    "topic": "Vali Falls",
+    "hook": "నేను సోదరునితో పోరాడుతుండగా నీవు దాగి చూశావు."
+  },
+  {
+    "number": 49,
+    "title": "Tara's Grief",
+    "title_te": "తార విలాపం",
+    "topic": "Tara's Grief",
+    "hook": "అంగదుడు తండ్రిని, ఆశ్రయాన్ని కోల్పోయాడు."
+  },
+  {
+    "number": 50,
+    "title": "The Monsoon Wait",
+    "title_te": "వర్షాకాల నిరీక్షణ",
+    "topic": "The Monsoon Wait",
+    "hook": "వర్షం జాడలను కప్పి మిత్రులను నిలిపివేసింది."
+  },
+  {
+    "number": 51,
+    "title": "The Search Begins",
+    "title_te": "నలుదిక్కుల అన్వేషణ",
+    "topic": "The Search Begins",
+    "hook": "ప్రతి దిశకు ఒక అన్వేషక బృందాన్ని పంపండి."
+  },
+  {
+    "number": 52,
+    "title": "The Southern Search",
+    "title_te": "దక్షిణ సముద్రతీరం",
+    "topic": "The Southern Search",
+    "hook": "మా అన్వేషణ సముద్రపు అంచుకు చేరింది."
+  },
+  {
+    "number": 53,
+    "title": "Sampati's Vision",
+    "title_te": "సంపాతి తెలిపిన జాడ",
+    "topic": "Sampati's Vision",
+    "hook": "నా దూరదృష్టికి లంక ఉద్యానవనాలు కనిపిస్తున్నాయి."
+  },
+  {
+    "number": 54,
+    "title": "The Strength Within",
+    "title_te": "హనుమంతుని శక్తి జాగృతి",
+    "topic": "The Strength Within",
+    "hook": "దూరం దూకగలను; తిరిగి ఈ సముద్రం దాటలేను."
+  },
+  {
+    "number": 55,
+    "title": "The Leap to Lanka",
+    "title_te": "లంకకు మహాదూకుడు",
+    "topic": "The Leap to Lanka",
+    "hook": "సీతను కనుగొనక తిరిగి రాను."
+  },
+  {
+    "number": 56,
+    "title": "Hanuman Finds the Ashoka Grove",
+    "title_te": "కాపలాలో లంక",
+    "topic": "Hanuman Finds the Ashoka Grove",
+    "hook": "రావణుని భవనాలు వెతికినా సీత కనిపించలేదు."
+  },
+  {
+    "number": 57,
+    "title": "Sita in the Ashoka Grove",
+    "title_te": "అశోకవనంలో సీత",
+    "topic": "Sita in the Ashoka Grove",
+    "hook": "గడువు సమీపిస్తోంది; నా బంగారు సింహాసనం అంగీకరించు."
+  },
+  {
+    "number": 58,
+    "title": "The Messenger's Choice",
+    "title_te": "సీతను వెంట తీసుకెళ్లే ప్రతిపాదన",
+    "topic": "The Messenger's Choice",
+    "hook": "ఈ ఉంగరంపై రాముని ముద్ర, స్పర్శ ఉన్నాయి."
+  },
+  {
+    "number": 59,
+    "title": "The Grove in Flames",
+    "title_te": "లంకలో హనుమంతుని వీరత్వం",
+    "topic": "The Grove in Flames",
+    "hook": "నా వీపుపై రా; అలలు దాటి తీసుకెళ్తాను."
+  },
+  {
+    "number": 60,
+    "title": "A Burning Warning",
+    "title_te": "లంకాదహనం",
+    "topic": "A Burning Warning",
+    "hook": "హనుమంతుడు చెట్లను పెకలించి కాపలాదారులను ఓడించాడు."
+  },
+  {
+    "number": 61,
+    "title": "The News of Sita",
+    "title_te": "సీతవార్త",
+    "topic": "The News of Sita",
+    "hook": "రావణుని సైనికులు హనుమంతుని తోకకు వస్త్రాలు చుట్టారు."
+  },
+  {
+    "number": 62,
+    "title": "The March to the Sea",
+    "title_te": "సముద్రతీరానికి సేన",
+    "topic": "The March to the Sea",
+    "hook": "చెట్లకింద సీత క్షేమంగా, ధైర్యంగా ఉంది."
+  },
+  {
+    "number": 63,
+    "title": "Vibhishana Seeks Refuge",
+    "title_te": "విభీషణునికి అభయం",
+    "topic": "Vibhishana Seeks Refuge",
+    "hook": "రాముని ఆజ్ఞతో సైన్యమంతా బయలుదేరుతుంది."
+  },
+  {
+    "number": 64,
+    "title": "The Bridge of Stones",
+    "title_te": "సముద్రంపై సేతువు",
+    "topic": "The Bridge of Stones",
+    "hook": "అన్నను హెచ్చరించాను; అతడు గర్వాన్నే ఎంచుకున్నాడు."
+  },
+  {
+    "number": 65,
+    "title": "Across the Ocean",
+    "title_te": "సేతువు దాటి లంకకు",
+    "topic": "Across the Ocean",
+    "hook": "నలుడు దారి కొలిచి రాళ్లను వరుసగా పేర్చాడు."
+  },
+  {
+    "number": 66,
+    "title": "The Last Offer",
+    "title_te": "అంగదుని శాంతి సందేశం",
+    "topic": "The Last Offer",
+    "hook": "సేతువు నిలిచింది; వెనుక వరుసలు దాటుతున్నాయి."
+  },
+  {
+    "number": 67,
+    "title": "Lanka's Gates Open",
+    "title_te": "లంక యుద్ధారంభం",
+    "topic": "Lanka's Gates Open",
+    "hook": "సీతను అప్పగించి ప్రజలను మరో యుద్ధం నుంచి కాపాడు."
+  },
+  {
+    "number": 68,
+    "title": "Indrajit's Illusion",
+    "title_te": "ఇంద్రజిత్తు నాగాస్త్రం",
+    "topic": "Indrajit's Illusion",
+    "hook": "ద్వారాలు తెరుచుకున్నాయి; రాళ్లు, ఇనుపాయుధాలు ఢీకొన్నాయి."
+  },
+  {
+    "number": 69,
+    "title": "Kumbhakarna Awakes",
+    "title_te": "కుంభకర్ణుని మేల్కొలుపు",
+    "topic": "Kumbhakarna Awakes",
+    "hook": "కనిపించని నా బాణాలు ఆకాశాన్నే భయపెడతాయి."
+  },
+  {
+    "number": 70,
+    "title": "The Giant Falls",
+    "title_te": "కుంభకర్ణుని అంతం",
+    "topic": "The Giant Falls",
+    "hook": "నా సోదరుణ్ణి మేల్కొలపండి; లంకకు అతని బలం కావాలి."
+  },
+  {
+    "number": 71,
+    "title": "The Healer's Herb",
+    "title_te": "లక్ష్మణునికి సంజీవని",
+    "topic": "The Healer's Herb",
+    "hook": "కుంభకర్ణుడు యుద్ధభూమిలో యోధులను తొక్కుకుంటూ సాగాడు."
+  },
+  {
+    "number": 72,
+    "title": "Lakshmana Rises",
+    "title_te": "లక్ష్మణునికి జీవం",
+    "topic": "Lakshmana Rises",
+    "hook": "ఈ అస్త్రం లక్ష్మణుణ్ణి మౌనింపజేస్తుంది."
+  },
+  {
+    "number": 73,
+    "title": "Indrajit's Secret Rite",
+    "title_te": "నికుంభిల యాగ రహస్యం",
+    "topic": "Indrajit's Secret Rite",
+    "hook": "ఔషధాన్ని గుర్తించలేక హనుమంతుడు పర్వతాన్నే ఎత్తుకొచ్చాడు."
+  },
+  {
+    "number": 74,
+    "title": "Indrajit Defeated",
+    "title_te": "ఇంద్రజిత్తు వధ",
+    "topic": "Indrajit Defeated",
+    "hook": "నికుంభిల యాగం ఇంద్రజిత్తును అజేయుణ్ణి చేస్తుంది."
+  },
+  {
+    "number": 75,
+    "title": "Ravana's Sorrow",
+    "title_te": "ఇంద్రజిత్తుపై రావణుని శోకం",
+    "topic": "Ravana's Sorrow",
+    "hook": "ఈ యాగవేదిక దాకా నన్ను వెంబడించావు."
+  },
+  {
+    "number": 76,
+    "title": "The Final Duel Begins",
+    "title_te": "రామరావణుల తుది సమరం",
+    "topic": "The Final Duel Begins",
+    "hook": "నా కుమారుడు పడిపోయాడు; లంక తరువాత శోకించుగాక."
+  },
+  {
+    "number": 77,
+    "title": "Ravana's Last Stand",
+    "title_te": "రావణుని చివరి పోరాటం",
+    "topic": "Ravana's Last Stand",
+    "hook": "సీతను అప్పగిస్తే మరింత రక్తపాతం అవసరం లేదు."
+  },
+  {
+    "number": 78,
+    "title": "The Fall of Ravana",
+    "title_te": "రావణుని పతనం",
+    "topic": "The Fall of Ravana",
+    "hook": "నా అస్త్రాలు దేవతలను, రాజులను జయించాయి."
+  },
+  {
+    "number": 79,
+    "title": "Mandodari's Lament",
+    "title_te": "మండోదరి విలాపం",
+    "topic": "Mandodari's Lament",
+    "hook": "దివ్యబాణం తగలగా రావణుని విల్లు జారిపోయింది."
+  },
+  {
+    "number": 80,
+    "title": "Vibhishana Crowned",
+    "title_te": "విభీషణుని పట్టాభిషేకం",
+    "topic": "Vibhishana Crowned",
+    "hook": "నీ విద్య నీ కోరికను అదుపు చేయలేకపోయింది."
+  },
+  {
+    "number": 81,
+    "title": "Sita's Ordeal",
+    "title_te": "సీత అగ్నిప్రవేశం",
+    "topic": "Sita's Ordeal",
+    "hook": "రావణుని క్రూరత్వం పునరావృతం చేయకుండా లంకను కాపాడతాను."
+  },
+  {
+    "number": 82,
+    "title": "The Gods Reveal Rama's Purpose",
+    "title_te": "రాముని దివ్యస్వరూపం",
+    "topic": "The Gods Reveal Rama's Purpose",
+    "hook": "నా హృదయం నిలిపిన సత్యానికి అగ్ని సాక్షి కావాలి."
+  },
+  {
+    "number": 83,
+    "title": "Leaving Lanka for Ayodhya",
+    "title_te": "అయోధ్యకు ప్రయాణం",
+    "topic": "Leaving Lanka for Ayodhya",
+    "hook": "రామా, దేవతల కార్యం నెరవేరింది."
+  },
+  {
+    "number": 84,
+    "title": "Hanuman's Good News",
+    "title_te": "భరతునికి శుభవార్త",
+    "topic": "Hanuman's Good News",
+    "hook": "చివరకు ఇంటిదారి తెరుచుకుంది."
+  },
+  {
+    "number": 85,
+    "title": "Bharata Welcomes Rama",
+    "title_te": "అయోధ్యలో సోదరుల కలయిక",
+    "topic": "Bharata Welcomes Rama",
+    "hook": "రాముడు సముద్రం దాటి రావణుణ్ణి ఓడించాడు."
+  },
+  {
+    "number": 86,
+    "title": "The Coronation",
+    "title_te": "రామసీతల పట్టాభిషేకం",
+    "topic": "The Coronation",
+    "hook": "అన్నా, నీ పాదుకలను, రాజ్యాన్ని తిరిగి ఇస్తున్నాను."
+  },
+  {
+    "number": 87,
+    "title": "Ayodhya Under Rama's Rule",
+    "title_te": "రామరాజ్య సుభిక్షం",
+    "topic": "Ayodhya Under Rama's Rule",
+    "hook": "ఋషులు రామసీతలపై పవిత్ర జలం అభిషేకించారు."
+  },
+  {
+    "number": 88,
+    "title": "The Rumor in Ayodhya",
+    "title_te": "సీతపై అపవాదు",
+    "topic": "The Rumor in Ayodhya",
+    "hook": "తమ సమస్యలతో వచ్చినవారికి సభ తెరిచి ఉండేది."
+  },
+  {
+    "number": 89,
+    "title": "Sita Leaves the City",
+    "title_te": "వాల్మీకి ఆశ్రమానికి సీత",
+    "topic": "Sita Leaves the City",
+    "hook": "చాకలి మాటలు వింటున్న సభకు చేరాయి."
+  },
+  {
+    "number": 90,
+    "title": "The Twins Are Born",
+    "title_te": "లవకుశుల జననం",
+    "topic": "The Twins Are Born",
+    "hook": "నది మలుపు అవతల వాల్మీకి ఆశ్రమం ఉంది."
+  },
+  {
+    "number": 91,
+    "title": "The Song of Rama",
+    "title_te": "లవకుశులకు రామాయణ విద్య",
+    "topic": "The Song of Rama",
+    "hook": "సీత కుమారులకు లవుడు, కుశుడు అని పేర్లు పెట్టింది."
+  },
+  {
+    "number": 92,
+    "title": "The Horse of the Sacrifice",
+    "title_te": "అశ్వమేధ యాగం",
+    "topic": "The Horse of the Sacrifice",
+    "hook": "నేను రచించిన క్రమంలోనే పద్యాలు నేర్చుకోండి."
+  },
+  {
+    "number": 93,
+    "title": "The Twins Challenge the Army",
+    "title_te": "యాగాశ్వాన్ని ఆపిన కవలలు",
+    "topic": "The Twins Challenge the Army",
+    "hook": "గుర్రం సంచరించుగాక; ప్రతి రాజ్యం తన నిర్ణయం తీసుకోగాక."
+  },
+  {
+    "number": 94,
+    "title": "The King Hears the Song",
+    "title_te": "రామసభలో రామాయణ గానం",
+    "topic": "The King Hears the Song",
+    "hook": "ఈ గుర్రంపై రాముని రాజముద్ర ఉంది."
+  },
+  {
+    "number": 95,
+    "title": "Sita's Final Witness",
+    "title_te": "సీత భూమాతను కోరింది",
+    "topic": "Sita's Final Witness",
+    "hook": "ఈ గీతాన్ని వాల్మీకి మహర్షి వద్ద నేర్చుకున్నాం."
+  },
+  {
+    "number": 96,
+    "title": "The Twins Stay with Rama",
+    "title_te": "అయోధ్యలో లవకుశులు",
+    "topic": "The Twins Stay with Rama",
+    "hook": "మనసులో నిష్ఠగా ఉంటే భూమాతా, నన్ను స్వీకరించు."
+  },
+  {
+    "number": 97,
+    "title": "Lava and Kusha Learn the King's Duties",
+    "title_te": "రాముని ధర్మపాలన",
+    "topic": "Lava and Kusha Learn the King's Duties",
+    "hook": "తండ్రి అప్పగించే బాధ్యతలు నేర్చుకుంటాము."
+  },
+  {
+    "number": 98,
+    "title": "Rama Turns Toward the Sarayu",
+    "title_te": "రాముని అంతిమ ప్రయాణం",
+    "topic": "Rama Turns Toward the Sarayu",
+    "hook": "న్యాయరాజు చిన్నవారి మాటనూ వినాలి."
+  },
+  {
+    "number": 99,
+    "title": "The Sarayu's Embrace",
+    "title_te": "సరయూలో రాముని ప్రస్థానం",
+    "topic": "The Sarayu's Embrace",
+    "hook": "కాలం పిలిచింది; నేను వెనుదిరగను."
+  },
+  {
+    "number": 100,
+    "title": "Valmiki's Song Endures",
+    "title_te": "తరతరాలకు రామకథ",
+    "topic": "Valmiki's Song Endures",
+    "hook": "రాముడు సరయూలోకి ప్రవేశించగా ప్రజలు చూశారు."
+  }
+]

@@ -23,6 +23,8 @@ def next_slot(first, period, earliest):
 
 
 def plan(state, episodes, now):
+    if not state.get("automation_enabled", True):
+        return "idle", None
     now = now.astimezone(IST)
     start = datetime.fromisoformat(state["start_at"]).astimezone(IST)
     period = timedelta(hours=state["short_interval_hours"])
@@ -63,6 +65,8 @@ def plan(state, episodes, now):
 
 
 def reel_due(state, now):
+    if not state.get("automation_enabled", True):
+        return False
     if state.get("start_at") and now < datetime.fromisoformat(state["start_at"]):
         return False
     return time(7) <= now.time() < time(14, 15) and not any(

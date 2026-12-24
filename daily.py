@@ -19,7 +19,7 @@ from cairosvg.surface import PNGSurface
 from cairosvg.parser import Tree
 from imageio_ffmpeg import get_ffmpeg_exe
 from storypot import Bookends
-from bhaagalu import name as episode_name
+from bhaagalu import name as episode_name, spoken_name
 import widescreen
 import staging
 import cinema
@@ -115,7 +115,10 @@ VOICES = {'narrator':(3,1.05), 'yaksha':(16,1.02), 'king':(18,1.03), 'bhishma':(
 VOICES.update({name:(spec[2],1.03) for name,spec in CAST.items()})
 SHOTS = dict(zip('yaksha fallen meeting king bhima arjuna mothers heart madri blessing miracle brothers'.split(),range(12)))
 VOW = {'prince','palace','father','warrior','river','destiny'}
-SIGHTS = set(CAST) | PLACES | set(SHOTS) | VOW | {'lake','lotus','stars','sunrise'}
+SIGHTS = set(CAST) | PLACES | set(SHOTS) | VOW | {
+    'forest','river','court','palace','battlefield','mountain','night',
+    'garden','war','deep','lake','lotus','stars','sunrise'
+}
 
 
 def parse(text):
@@ -278,15 +281,15 @@ def read_episodes(book):
             raise ValueError(f'Invalid heading "{heading}". Example: ## Episode 1: Title')
         number=int(match[1])
         if number in entries:
-            raise ValueError(f'Episode {number} appears twice in Mahabharata.txt.')
+            raise ValueError(f'Episode {number} appears twice in Ramayana.txt.')
         entries[number]=match[2].strip()+'\n'+body.strip()
     if not entries:
-        raise ValueError('Add a numbered heading to Mahabharata.txt, for example ## Episode 1: Title')
+        raise ValueError('Add a numbered heading to Ramayana.txt, for example ## Episode 1: Title')
     return entries
 
 
 def episodes():
-    return read_episodes((ROOT/'Mahabharata.txt').read_text(encoding='utf-8-sig'))
+    return read_episodes((ROOT/'Ramayana.txt').read_text(encoding='utf-8-sig'))
 
 
 def main():
@@ -308,11 +311,11 @@ def main():
         else:
             answer=choice.group(1)
         if not answer.isdigit() or int(answer) not in book:
-            raise ValueError('Choose a number listed in Mahabharata.txt.')
+            raise ValueError('Choose a number listed in Ramayana.txt.')
         number=int(answer)
         text=f'Episode {number:02d} '+book[number]
     title,beats=parse(text)
-    shots=staging.plan(beats,number)
+    shots=staging.plan(beats,number,series='ramayana')
     dialogue = list(telugu.lines(number, beats)) if number is not None else None
     last_number = number
     if '--pair' in sys.argv:
@@ -320,7 +323,7 @@ def main():
             raise ValueError('Pairing needs two consecutive portrait episodes.')
         last_number = number + 1
         _, second = parse(book[last_number])
-        shots.extend(staging.plan(second,last_number))
+        shots.extend(staging.plan(second,last_number,series='ramayana'))
         dialogue.extend(telugu.lines(last_number, second))
         beats.extend(second)
         title = f'Episodes {number:02d}-{last_number:02d} ' + book[number].splitlines()[0]
@@ -354,7 +357,11 @@ def main():
             display = title
         else:
             indices = range(number,last_number+1)
-            takes = [ROOT/'title_audio'/f'{i:03}.mp3' for i in indices]
+            takes = []
+            for i in indices:
+                title_take = folder/f'title-{i:03}.wav'
+                telugu.speak(spoken_name(i), 'narrator', title_take)
+                takes.append(title_take)
             display = ' · '.join(episode_name(i) for i in indices)
         video=folder/(slug+'.mp4')
         audio = folder/'narration.wav'
@@ -362,7 +369,7 @@ def main():
             from score import mix
             audio = mix(ff, folder, pcm, [end/FPS for end in ends],
                         [beat[3] for beat in beats], number)
-        cards = Bookends(audio,takes,display,'Mahabharatam',FPS,ends[-1],
+        cards = Bookends(audio,takes,display,'Ramayanam',FPS,ends[-1],
                          portrait=not wide,closing='--continues' not in sys.argv)
         if not classic:
             cards.shot=shots[0]
